@@ -1,10 +1,20 @@
 {
-  "last_run": "2026-11-29T03:31:27.935156+00:00",
+  "last_run": "2026-11-29T21:37:01.234331+00:00",
   "firms": [
     {
       "name": "LaSalle Network",
       "url": "https://www.thelasallenetwork.com/job-search/?job_tax_job-category=technology",
       "jobs": [
+        {
+          "title": "Senior Product Manager",
+          "url": "https://lasalleintel.com/jobs/senior-product-manager-163541/",
+          "location": "",
+          "firm": "LaSalle Network",
+          "department": null,
+          "_hash": "0ba741cb7324",
+          "discovered_at": "2026-11-28T21:34:02.312436+00:00",
+          "is_new": false
+        },
         {
           "title": "Senior Program Manager",
           "url": "https://lasalleintel.com/jobs/senior-program-manager-163621/",
@@ -22,16 +32,6 @@
           "firm": "LaSalle Network",
           "department": null,
           "_hash": "d8ac151b5f06",
-          "discovered_at": "2026-11-28T21:34:02.312436+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Senior Product Manager",
-          "url": "https://lasalleintel.com/jobs/senior-product-manager-163541/",
-          "location": "",
-          "firm": "LaSalle Network",
-          "department": null,
-          "_hash": "0ba741cb7324",
           "discovered_at": "2026-11-28T21:34:02.312436+00:00",
           "is_new": false
         }
