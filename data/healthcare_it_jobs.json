@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-11-29T21:37:05.229656+00:00",
+  "last_run": "2026-11-30T03:58:11.521199+00:00",
   "firms": [
     {
       "name": "Built In Chicago \u2014 Project/Program Management",
@@ -1598,14 +1598,14 @@
           "is_new": false
         },
         {
-          "title": "Client Success Executive",
-          "url": "https://builtinchicago.org/job/client-success-executive/12105398",
+          "title": "Client Support Manager",
+          "url": "https://builtinchicago.org/job/client-support-manager/12105349",
           "location": "",
           "firm": "Built In Chicago \u2014 Customer Success",
           "department": "customer_success",
-          "_hash": "054150ce4f86",
-          "discovered_at": "2026-11-05T21:00:23.237838+00:00",
-          "is_new": false
+          "_hash": "fdae593ba52e",
+          "discovered_at": "2026-11-30T03:58:11.521199+00:00",
+          "is_new": true
         },
         {
           "title": "Customer Success Manager - Quality",
