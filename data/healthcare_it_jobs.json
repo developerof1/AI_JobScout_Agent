@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-01T04:30:20.353078+00:00",
+  "last_run": "2026-12-01T11:30:03.017716+00:00",
   "firms": [
     {
       "name": "Built In Chicago \u2014 Project/Program Management",
@@ -593,7 +593,7 @@
           "department": "program_management",
           "_hash": "2310f6392bb1",
           "discovered_at": "2026-12-01T04:30:20.353078+00:00",
-          "is_new": true
+          "is_new": false
         }
       ]
     },
@@ -729,7 +729,7 @@
           "department": "product_management",
           "_hash": "d8d91ba52a8f",
           "discovered_at": "2026-12-01T04:30:20.353078+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Senior Product Manager (Insurance)",
@@ -1445,7 +1445,7 @@
           "department": "customer_success",
           "_hash": "932d081ac8ea",
           "discovered_at": "2026-12-01T04:30:20.353078+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Enterprise Customer Success Manager",
@@ -1578,6 +1578,16 @@
           "is_new": false
         },
         {
+          "title": "(US) Customer Success Manager - Great Lakes",
+          "url": "https://builtinchicago.org/job/us-customer-success-manager-great-lakes/12625158",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Customer Success",
+          "department": "customer_success",
+          "_hash": "7e58b9fd3f31",
+          "discovered_at": "2026-12-01T11:30:03.017716+00:00",
+          "is_new": true
+        },
+        {
           "title": "Client Success Senior Manager",
           "url": "https://builtinchicago.org/job/client-success-senior-manager/12620061",
           "location": "",
@@ -1585,7 +1595,7 @@
           "department": "customer_success",
           "_hash": "3101091771dd",
           "discovered_at": "2026-12-01T04:30:20.353078+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Director, Customer Partnerships",
@@ -1625,7 +1635,7 @@
           "department": "customer_success",
           "_hash": "0da623ac5ac5",
           "discovered_at": "2026-12-01T04:30:20.353078+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Director, Customer Success",
@@ -1865,16 +1875,6 @@
           "department": "customer_success",
           "_hash": "488db2c31ac5",
           "discovered_at": "2026-11-13T03:09:15.322382+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Scaled Customer Engagement Manager (9-month contract)",
-          "url": "https://builtinchicago.org/job/scaled-customer-engagement-manager-9-month-contract/12191760",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Customer Success",
-          "department": "customer_success",
-          "_hash": "c3198b4855f1",
-          "discovered_at": "2026-11-12T21:22:11.730820+00:00",
           "is_new": false
         },
         {
