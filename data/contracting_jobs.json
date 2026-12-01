@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-01T04:28:02.306534+00:00",
+  "last_run": "2026-12-01T11:30:24.938438+00:00",
   "firms": [
     {
       "name": "LaSalle Network",
@@ -49,7 +49,7 @@
           "department": null,
           "_hash": "686cfa06a3eb",
           "discovered_at": "2026-12-01T04:28:02.306534+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Senior Project Manager \u2013 Oil & Gas Transportation Infrastructure",
@@ -59,7 +59,7 @@
           "department": null,
           "_hash": "d2532759b52e",
           "discovered_at": "2026-12-01T04:28:02.306534+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Project Manager (Oil and Gas Infrastructure)",
@@ -69,7 +69,7 @@
           "department": null,
           "_hash": "146aa86f9fe5",
           "discovered_at": "2026-12-01T04:28:02.306534+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Marketing Project Manager",
@@ -79,7 +79,7 @@
           "department": null,
           "_hash": "5603f36be30b",
           "discovered_at": "2026-12-01T04:28:02.306534+00:00",
-          "is_new": true
+          "is_new": false
         }
       ]
     },
@@ -135,7 +135,7 @@
           "department": null,
           "_hash": "4fd881812ead",
           "discovered_at": "2026-12-01T04:28:02.306534+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "data center environmental permitting program manager",
@@ -453,7 +453,7 @@
           "department": null,
           "_hash": "d5239d7be4fe",
           "discovered_at": "2026-12-01T04:28:02.306534+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Sr. Technical Project Manager, Marketing Technology",
