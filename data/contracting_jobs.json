@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-11-30T03:57:57.866539+00:00",
+  "last_run": "2026-12-01T04:28:02.306534+00:00",
   "firms": [
     {
       "name": "LaSalle Network",
@@ -42,14 +42,44 @@
       "url": "https://www.ptechpartners.com/jobs/",
       "jobs": [
         {
-          "title": "Technical Product Manager - Retool",
-          "url": "https://www.ptechpartners.com/job/chicago-il/technical-product-manager-retool/106351",
+          "title": "Lead Technical Product Manager",
+          "url": "https://www.ptechpartners.com/job/chicago-il/lead-technical-product-manager/106356",
           "location": "",
           "firm": "Peterson Technology Partners",
           "department": null,
-          "_hash": "9b92b7777493",
-          "discovered_at": "2026-11-25T22:59:01.459162+00:00",
-          "is_new": false
+          "_hash": "686cfa06a3eb",
+          "discovered_at": "2026-12-01T04:28:02.306534+00:00",
+          "is_new": true
+        },
+        {
+          "title": "Senior Project Manager \u2013 Oil & Gas Transportation Infrastructure",
+          "url": "https://www.ptechpartners.com/job/houston-tx/senior-project-manager-oil-gas-transportation-infrastructure/106247",
+          "location": "",
+          "firm": "Peterson Technology Partners",
+          "department": null,
+          "_hash": "d2532759b52e",
+          "discovered_at": "2026-12-01T04:28:02.306534+00:00",
+          "is_new": true
+        },
+        {
+          "title": "Project Manager (Oil and Gas Infrastructure)",
+          "url": "https://www.ptechpartners.com/job/allentown-pa/project-manager-oil-and-gas-infrastructure/106170",
+          "location": "",
+          "firm": "Peterson Technology Partners",
+          "department": null,
+          "_hash": "146aa86f9fe5",
+          "discovered_at": "2026-12-01T04:28:02.306534+00:00",
+          "is_new": true
+        },
+        {
+          "title": "Marketing Project Manager",
+          "url": "https://www.ptechpartners.com/job/irving-tx/marketing-project-manager/106355",
+          "location": "",
+          "firm": "Peterson Technology Partners",
+          "department": null,
+          "_hash": "5603f36be30b",
+          "discovered_at": "2026-12-01T04:28:02.306534+00:00",
+          "is_new": true
         }
       ]
     },
@@ -57,26 +87,6 @@
       "name": "Randstad",
       "url": "https://www.randstadusa.com/jobs/q-project-manager/illinois/chicago/mi-25/",
       "jobs": [
-        {
-          "title": "technology project manager",
-          "url": "https://www.randstadusa.com/jobs/4/1368258/technology-project-manager_chicago/",
-          "location": "",
-          "firm": "Randstad",
-          "department": null,
-          "_hash": "2b53d5f091c5",
-          "discovered_at": "2026-11-11T21:06:17.378329+00:00",
-          "is_new": false
-        },
-        {
-          "title": "it assoc project manager ld",
-          "url": "https://www.randstadusa.com/jobs/4/1369294/it-assoc-project-manager-ld_cleveland/",
-          "location": "",
-          "firm": "Randstad",
-          "department": null,
-          "_hash": "c68bf4b57eb2",
-          "discovered_at": "2026-11-20T21:43:55.737268+00:00",
-          "is_new": false
-        },
         {
           "title": "senior project manager - payments & client implementations",
           "url": "https://www.randstadusa.com/jobs/4/1367617/senior-project-manager-payments-client-implementations_atlanta/",
@@ -116,6 +126,16 @@
           "_hash": "9f2a0a837ae6",
           "discovered_at": "2026-11-04T20:43:11.539612+00:00",
           "is_new": false
+        },
+        {
+          "title": "program manager 5586",
+          "url": "https://www.randstadusa.com/jobs/4/1369803/program-manager-5586_saint-louis/",
+          "location": "",
+          "firm": "Randstad",
+          "department": null,
+          "_hash": "4fd881812ead",
+          "discovered_at": "2026-12-01T04:28:02.306534+00:00",
+          "is_new": true
         },
         {
           "title": "data center environmental permitting program manager",
@@ -426,6 +446,16 @@
       "url": "",
       "jobs": [
         {
+          "title": "Senior Project Manager",
+          "url": "https://aquent.com/find-work/214811",
+          "location": "Atlanta, GA",
+          "firm": "Aquent",
+          "department": null,
+          "_hash": "d5239d7be4fe",
+          "discovered_at": "2026-12-01T04:28:02.306534+00:00",
+          "is_new": true
+        },
+        {
           "title": "Sr. Technical Project Manager, Marketing Technology",
           "url": "https://aquent.com/find-work/214721",
           "location": "San Francisco, CA",
@@ -493,16 +523,6 @@
           "department": null,
           "_hash": "2a52f947e87a",
           "discovered_at": "2026-11-16T23:14:58.295141+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Product Manager \u2013 Personalization & MarTech Innovation",
-          "url": "https://aquent.com/find-work/214097",
-          "location": "Los Angeles, CA",
-          "firm": "Aquent",
-          "department": null,
-          "_hash": "1495b52cdb26",
-          "discovered_at": "2026-10-30T19:01:41.610284+00:00",
           "is_new": false
         },
         {
