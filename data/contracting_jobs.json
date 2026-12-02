@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-02T12:16:45.325347+00:00",
+  "last_run": "2026-12-02T18:02:46.265402+00:00",
   "firms": [
     {
       "name": "LaSalle Network",
@@ -49,16 +49,6 @@
           "department": null,
           "_hash": "9b92b7777493",
           "discovered_at": "2026-12-02T12:16:45.325347+00:00",
-          "is_new": true
-        },
-        {
-          "title": "Lead Technical Product Manager",
-          "url": "https://www.ptechpartners.com/job/chicago-il/lead-technical-product-manager/106356",
-          "location": "",
-          "firm": "Peterson Technology Partners",
-          "department": null,
-          "_hash": "686cfa06a3eb",
-          "discovered_at": "2026-12-01T04:28:02.306534+00:00",
           "is_new": false
         }
       ]
@@ -98,6 +88,26 @@
           "is_new": false
         },
         {
+          "title": "engineering project manager",
+          "url": "https://www.randstadusa.com/jobs/141/1377746/engineering-project-manager_skaneateles-falls/",
+          "location": "",
+          "firm": "Randstad",
+          "department": null,
+          "_hash": "6d08974928c8",
+          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
+          "is_new": true
+        },
+        {
+          "title": "program manager medical spend optimization",
+          "url": "https://www.randstadusa.com/jobs/308/ab_5187671/program-manager-medical-spend-optimization_tampa/",
+          "location": "",
+          "firm": "Randstad",
+          "department": null,
+          "_hash": "21f9c9187909",
+          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
+          "is_new": true
+        },
+        {
           "title": "program manager",
           "url": "https://www.randstadusa.com/jobs/308/ab_5148026/program-manager_aurora/",
           "location": "",
@@ -115,7 +125,7 @@
           "department": null,
           "_hash": "267a9c97415f",
           "discovered_at": "2026-12-02T12:16:45.325347+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "program manager ii",
@@ -125,7 +135,7 @@
           "department": null,
           "_hash": "fda250e8dad9",
           "discovered_at": "2026-12-02T12:16:45.325347+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "data center environmental permitting program manager",
@@ -135,16 +145,6 @@
           "department": null,
           "_hash": "3e2ce66af784",
           "discovered_at": "2026-11-04T20:43:11.539612+00:00",
-          "is_new": false
-        },
-        {
-          "title": "supply chain / program management representative",
-          "url": "https://www.randstadusa.com/jobs/4/1369143/supply-chain-program-management-representative_san-francisco/",
-          "location": "",
-          "firm": "Randstad",
-          "department": null,
-          "_hash": "5717d5052bb5",
-          "discovered_at": "2026-11-19T22:01:01.673005+00:00",
           "is_new": false
         },
         {
@@ -280,84 +280,74 @@
       "url": "https://epitec.com/wp-json/matador/v1/jobs/job-listings",
       "jobs": [
         {
-          "title": "Marketing Project Manager",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/marketing-project-manager-107779/",
-          "location": "Boston",
-          "firm": "Epitec",
-          "department": null,
-          "_hash": "3e11f020b367",
-          "discovered_at": "2026-10-14T18:20:29.065586+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Project Manager",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/project-manager-107777/",
-          "location": "Los Angeles",
-          "firm": "Epitec",
-          "department": null,
-          "_hash": "114669e9501f",
-          "discovered_at": "2026-10-26T19:46:30.868532+00:00",
-          "is_new": false
-        },
-        {
-          "title": "IT Project Manager \u2013 Salesforce",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/it-project-manager-salesforce-107686/",
-          "location": "Providence",
-          "firm": "Epitec",
-          "department": null,
-          "_hash": "bf7e6579ba2c",
-          "discovered_at": "2026-10-26T19:46:30.868532+00:00",
-          "is_new": false
-        },
-        {
-          "title": "ID- DHW \u2013 Project Manager",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/id-dhw-project-manager-107603/",
-          "location": "Boise",
-          "firm": "Epitec",
-          "department": null,
-          "_hash": "57f7c02841c5",
-          "discovered_at": "2026-10-26T19:46:30.868532+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Agile Project Manager III",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/agile-project-manager-iii-107527/",
-          "location": "Birmingham",
-          "firm": "Epitec",
-          "department": null,
-          "_hash": "421b39641bbd",
-          "discovered_at": "2026-10-14T01:37:21.773153+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Project Manager III",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/project-manager-iii-107240/",
-          "location": "Culver City",
-          "firm": "Epitec",
-          "department": null,
-          "_hash": "d91071bd96f9",
-          "discovered_at": "2026-10-26T19:46:30.868532+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Project Manager",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/project-manager-107068/",
+          "title": "ID \u2013 DHW \u2013 Project Manager",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/id-dhw-project-manager-108998/",
           "location": "",
           "firm": "Epitec",
           "department": null,
+          "_hash": "eb82be8c2d3e",
+          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
+          "is_new": true
+        },
+        {
+          "title": "PUC: IT Project Manager",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/puc-it-project-manager-108996/",
+          "location": "",
+          "firm": "Epitec",
+          "department": null,
+          "_hash": "9f12ab614e43",
+          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
+          "is_new": true
+        },
+        {
+          "title": "PUC: Technical Project Manager",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/puc-technical-project-manager-108956/",
+          "location": "",
+          "firm": "Epitec",
+          "department": null,
+          "_hash": "435f70d72ce0",
+          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
+          "is_new": true
+        },
+        {
+          "title": "Project Manager 3",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/project-manager-3-108734/",
+          "location": "Plano",
+          "firm": "Epitec",
+          "department": null,
+          "_hash": "626f3c0163ef",
+          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
+          "is_new": true
+        },
+        {
+          "title": "Project Manager, Talent Operations",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/project-manager-talent-operations-108660/",
+          "location": "Ashburn",
+          "firm": "Epitec",
+          "department": null,
+          "_hash": "1ac1066db743",
+          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
+          "is_new": true
+        },
+        {
+          "title": "Project Manager",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/project-manager-108302/",
+          "location": "San Francisco",
+          "firm": "Epitec",
+          "department": null,
           "_hash": "114669e9501f",
           "discovered_at": "2026-10-26T19:46:30.868532+00:00",
           "is_new": false
         },
         {
-          "title": "Governance Project Manager",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/governance-project-manager-106881/",
-          "location": "atlanta",
+          "title": "Localization Project Manager II",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/localization-project-manager-ii-108217/",
+          "location": "Austin",
           "firm": "Epitec",
           "department": null,
-          "_hash": "663e3d370e12",
-          "discovered_at": "2026-10-26T19:46:30.868532+00:00",
-          "is_new": false
+          "_hash": "6c7744b8ef6f",
+          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
+          "is_new": true
         },
         {
           "title": "IT Infrastructure Project Manager",
@@ -370,14 +360,64 @@
           "is_new": false
         },
         {
-          "title": "Technical Project Manager",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/technical-project-manager-104356/",
-          "location": "Berkeley Heights",
+          "title": "Project/Program Manager (Non-IT) 3",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/project-program-manager-non-it-3-108951/",
+          "location": "Alpharetta",
           "firm": "Epitec",
           "department": null,
-          "_hash": "d898022a3653",
+          "_hash": "d64604e53116",
           "discovered_at": "2026-10-26T19:46:30.868532+00:00",
           "is_new": false
+        },
+        {
+          "title": "Project/Program Manager (Non-IT) 5",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/project-program-manager-non-it-5-108950/",
+          "location": "Alpharetta",
+          "firm": "Epitec",
+          "department": null,
+          "_hash": "3af4175f0126",
+          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
+          "is_new": true
+        },
+        {
+          "title": "Technical Program & Project Management Specialist",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/technical-program-project-management-specialist-106425/",
+          "location": "Dearborn",
+          "firm": "Epitec",
+          "department": null,
+          "_hash": "41fe7247cd48",
+          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
+          "is_new": true
+        },
+        {
+          "title": "Program Manager III-",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/program-manager-iii-108789/",
+          "location": "Omaha",
+          "firm": "Epitec",
+          "department": null,
+          "_hash": "fdb6bf6706ea",
+          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
+          "is_new": true
+        },
+        {
+          "title": "Program Manager, Human Resources Compliance \u2013 Mid-Level",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/program-manager-human-resources-compliance-mid-level-108782/",
+          "location": "Framingham",
+          "firm": "Epitec",
+          "department": null,
+          "_hash": "385df83a01ae",
+          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
+          "is_new": true
+        },
+        {
+          "title": "Program Manager III",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/program-manager-iii-108649/",
+          "location": "Cupertino",
+          "firm": "Epitec",
+          "department": null,
+          "_hash": "a1c5bd018b31",
+          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
+          "is_new": true
         },
         {
           "title": "Non-IT Project/Program Manager III",
@@ -390,44 +430,24 @@
           "is_new": false
         },
         {
-          "title": "Project/Program Manager (Non-IT) 3 (Core Component Strategy Lead)",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/project-program-manager-non-it-3-core-component-strategy-lead-107749/",
-          "location": "",
+          "title": "Senior Product Manager \u2013 Settlements",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/senior-product-manager-settlements-108809/",
+          "location": "Toronto",
           "firm": "Epitec",
           "department": null,
-          "_hash": "e417d2e0a242",
-          "discovered_at": "2026-10-26T19:46:30.868532+00:00",
-          "is_new": false
+          "_hash": "b33ad3344b1c",
+          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
+          "is_new": true
         },
         {
-          "title": "Project/Program Manager (Non-IT) 3",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/project-program-manager-non-it-3-107747/",
-          "location": "Lafayette",
+          "title": "Product Manager 3",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/product-manager-3-108738/",
+          "location": "Plano",
           "firm": "Epitec",
           "department": null,
-          "_hash": "d64604e53116",
-          "discovered_at": "2026-10-26T19:46:30.868532+00:00",
-          "is_new": false
-        },
-        {
-          "title": "USA \u2013 Sr. Program Manager Business Professional",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/usa-sr-program-manager-business-professional-107648/",
-          "location": "Batesville",
-          "firm": "Epitec",
-          "department": null,
-          "_hash": "ed6b5f7c56ac",
-          "discovered_at": "2026-10-14T01:37:21.773153+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Product Manager 2",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/product-manager-2-107781/",
-          "location": "Seattle",
-          "firm": "Epitec",
-          "department": null,
-          "_hash": "cd31b1839265",
-          "discovered_at": "2026-10-17T01:02:47.750972+00:00",
-          "is_new": false
+          "_hash": "e1cabdb80a64",
+          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
+          "is_new": true
         }
       ]
     },
@@ -514,6 +534,16 @@
           "_hash": "2a52f947e87a",
           "discovered_at": "2026-11-16T23:14:58.295141+00:00",
           "is_new": false
+        },
+        {
+          "title": "Product Manager \u2013 Personalization & MarTech Innovation",
+          "url": "https://aquent.com/find-work/214097",
+          "location": "Los Angeles, CA",
+          "firm": "Aquent",
+          "department": null,
+          "_hash": "1495b52cdb26",
+          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
+          "is_new": true
         },
         {
           "title": "Program/ Project Manager",
