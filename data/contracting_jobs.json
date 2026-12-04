@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-03T22:02:28.402636+00:00",
+  "last_run": "2026-12-04T11:28:44.536413+00:00",
   "firms": [
     {
       "name": "LaSalle Network",
@@ -98,16 +98,6 @@
           "is_new": false
         },
         {
-          "title": "engineering project manager",
-          "url": "https://www.randstadusa.com/jobs/141/1377746/engineering-project-manager_skaneateles-falls/",
-          "location": "",
-          "firm": "Randstad",
-          "department": null,
-          "_hash": "6d08974928c8",
-          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
-          "is_new": false
-        },
-        {
           "title": "program manager medical spend optimization",
           "url": "https://www.randstadusa.com/jobs/308/ab_5187671/program-manager-medical-spend-optimization_tampa/",
           "location": "",
@@ -165,16 +155,6 @@
           "department": null,
           "_hash": "c6f6fedc7fae",
           "discovered_at": "2026-12-03T22:02:28.402636+00:00",
-          "is_new": true
-        },
-        {
-          "title": "data center environmental permitting program manager",
-          "url": "https://www.randstadusa.com/jobs/141/1367387/data-center-environmental-permitting-program-manager_denver/",
-          "location": "",
-          "firm": "Randstad",
-          "department": null,
-          "_hash": "3e2ce66af784",
-          "discovered_at": "2026-11-04T20:43:11.539612+00:00",
           "is_new": false
         },
         {
@@ -274,16 +254,6 @@
           "is_new": false
         },
         {
-          "title": "Product Manager, MarTech/AI",
-          "url": "https://mondo.com/jobs/job/product-manager-martechai-los-angeles-ca-91361-33618408/5a1914b3-dddd-11f1-a6aa-0242db9b5dbc",
-          "location": "Los Angeles, CA, 91361",
-          "firm": "Mondo",
-          "department": null,
-          "_hash": "4f78a11c9687",
-          "discovered_at": "2026-11-27T04:47:46.702507+00:00",
-          "is_new": false
-        },
-        {
           "title": "Director, Product Management",
           "url": "https://mondo.com/jobs/job/director-product-management-atlanta-ga-10016-33643552/84c8a213-e2c2-11f1-94f7-0242db9b5dbc",
           "location": "Atlanta, GA, 10016",
@@ -292,6 +262,16 @@
           "_hash": "1a423db3a537",
           "discovered_at": "2026-11-27T04:47:46.702507+00:00",
           "is_new": false
+        },
+        {
+          "title": "Sr. AI Project Manager",
+          "url": "https://mondo.com/jobs/job/sr-ai-project-manager-baltimore-md-21231-33684062/c08586e3-ece8-11f1-922c-0242db9b5dbc",
+          "location": "Baltimore, MD, 21231",
+          "firm": "Mondo",
+          "department": null,
+          "_hash": "dae8d3bac5af",
+          "discovered_at": "2026-12-04T11:28:44.536413+00:00",
+          "is_new": true
         }
       ]
     },
@@ -476,6 +456,16 @@
       "url": "",
       "jobs": [
         {
+          "title": "Project Manager",
+          "url": "https://aquent.com/find-work/214923",
+          "location": "Atlanta, GA",
+          "firm": "Aquent",
+          "department": null,
+          "_hash": "c6e0fc3709c3",
+          "discovered_at": "2026-11-19T22:01:01.673005+00:00",
+          "is_new": false
+        },
+        {
           "title": "Project Manager (Workfront expertise)",
           "url": "https://aquent.com/find-work/214883",
           "location": "San Diego, CA",
@@ -503,16 +493,6 @@
           "department": null,
           "_hash": "623a21501f29",
           "discovered_at": "2026-11-24T01:32:01.130790+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Project Manager",
-          "url": "https://aquent.com/find-work/214615",
-          "location": "Parsippany, NJ",
-          "firm": "Aquent",
-          "department": null,
-          "_hash": "c6e0fc3709c3",
-          "discovered_at": "2026-11-19T22:01:01.673005+00:00",
           "is_new": false
         },
         {
@@ -544,6 +524,16 @@
           "_hash": "2a52f947e87a",
           "discovered_at": "2026-11-16T23:14:58.295141+00:00",
           "is_new": false
+        },
+        {
+          "title": "Estimator / Project Manager- Trade Shows",
+          "url": "https://aquent.com/find-work/214229",
+          "location": "Maumee, OH",
+          "firm": "Aquent",
+          "department": null,
+          "_hash": "9cb2cf8634fe",
+          "discovered_at": "2026-12-04T11:28:44.536413+00:00",
+          "is_new": true
         },
         {
           "title": "Product Manager \u2013 Personalization & MarTech Innovation",
