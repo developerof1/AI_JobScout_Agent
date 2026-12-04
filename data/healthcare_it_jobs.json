@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-03T22:00:49.952888+00:00",
+  "last_run": "2026-12-04T11:27:48.688222+00:00",
   "firms": [
     {
       "name": "Built In Chicago \u2014 Project/Program Management",
@@ -13,7 +13,7 @@
           "department": "program_management",
           "_hash": "29256c04d74a",
           "discovered_at": "2026-12-03T22:00:49.952888+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "IT Project Manager, EDW/MDM",
@@ -83,16 +83,6 @@
           "department": "program_management",
           "_hash": "e1884e2e5099",
           "discovered_at": "2026-11-26T22:52:21.413498+00:00",
-          "is_new": false
-        },
-        {
-          "title": "IT Project Manager",
-          "url": "https://builtinchicago.org/job/it-project-manager/12359543",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Project/Program Management",
-          "department": "program_management",
-          "_hash": "d90cafd409f3",
-          "discovered_at": "2026-11-20T21:43:35.080611+00:00",
           "is_new": false
         },
         {
@@ -176,6 +166,16 @@
           "is_new": false
         },
         {
+          "title": "Senior Manager Performance & Project Management - eCOA",
+          "url": "https://builtinchicago.org/job/senior-manager-performance-project-management-ecoa/12824967",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Project/Program Management",
+          "department": "program_management",
+          "_hash": "eb45a76eb97d",
+          "discovered_at": "2026-12-04T11:27:48.688222+00:00",
+          "is_new": true
+        },
+        {
           "title": "Director Performance & Project Management-EST or CST",
           "url": "https://builtinchicago.org/job/director-performance-project-management-est-or-cst/12781970",
           "location": "",
@@ -183,6 +183,36 @@
           "department": "program_management",
           "_hash": "aa99c435cafa",
           "discovered_at": "2026-12-03T22:00:49.952888+00:00",
+          "is_new": false
+        },
+        {
+          "title": "Project Manager IV",
+          "url": "https://builtinchicago.org/job/project-manager-iv/12823707",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Project/Program Management",
+          "department": "program_management",
+          "_hash": "ea28a35a57be",
+          "discovered_at": "2026-12-04T11:27:48.688222+00:00",
+          "is_new": true
+        },
+        {
+          "title": "Program Manager, Global Communities",
+          "url": "https://builtinchicago.org/job/program-manager-global-communities/12822478",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Project/Program Management",
+          "department": "program_management",
+          "_hash": "253a7e2f453a",
+          "discovered_at": "2026-12-04T11:27:48.688222+00:00",
+          "is_new": true
+        },
+        {
+          "title": "Sr. Program Manager - Digital Supply Chain",
+          "url": "https://builtinchicago.org/job/sr-program-manager-digital-supply-chain/12814406",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Project/Program Management",
+          "department": "program_management",
+          "_hash": "9ef3d8fb5675",
+          "discovered_at": "2026-12-04T11:27:48.688222+00:00",
           "is_new": true
         },
         {
@@ -303,16 +333,6 @@
           "department": "program_management",
           "_hash": "97648065d2e5",
           "discovered_at": "2026-11-26T22:52:21.413498+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Project Manager, Business Improvement",
-          "url": "https://builtinchicago.org/job/project-manager-business-improvement/11619682",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Project/Program Management",
-          "department": "program_management",
-          "_hash": "e141435a5100",
-          "discovered_at": "2026-11-25T05:15:27.399572+00:00",
           "is_new": false
         },
         {
@@ -544,16 +564,6 @@
           "_hash": "b09e371b0666",
           "discovered_at": "2026-11-12T03:36:14.053860+00:00",
           "is_new": false
-        },
-        {
-          "title": "Symphony Project Manager PMO/IT",
-          "url": "https://builtinchicago.org/job/symphony-project-manager-pmo-it/11702495",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Project/Program Management",
-          "department": "program_management",
-          "_hash": "dd8baf2f3ed4",
-          "discovered_at": "2026-12-03T16:22:32.213215+00:00",
-          "is_new": false
         }
       ]
     },
@@ -579,16 +589,6 @@
           "department": "product_management",
           "_hash": "cc3c0979c669",
           "discovered_at": "2026-11-18T04:02:38.921675+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Technical Product Manager, Life Sciences",
-          "url": "https://builtinchicago.org/job/technical-product-manager-life-sciences/11790649",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Product",
-          "department": "product_management",
-          "_hash": "e65333bbc8b9",
-          "discovered_at": "2026-10-21T18:28:06.427885+00:00",
           "is_new": false
         },
         {
@@ -660,6 +660,16 @@
           "_hash": "ee61d84a5266",
           "discovered_at": "2026-11-12T03:36:14.053860+00:00",
           "is_new": false
+        },
+        {
+          "title": "Senior Product Manager, Commercial",
+          "url": "https://builtinchicago.org/job/senior-product-manager-commercial/12821262",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Product",
+          "department": "product_management",
+          "_hash": "89598d9f6059",
+          "discovered_at": "2026-12-04T11:27:48.688222+00:00",
+          "is_new": true
         },
         {
           "title": "Senior Product Manager",
@@ -953,16 +963,6 @@
         },
         {
           "title": "Product Manager",
-          "url": "https://builtinchicago.org/job/product-manager/12121674",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Product",
-          "department": "product_management",
-          "_hash": "0e656f4fa9f2",
-          "discovered_at": "2026-09-03T22:10:59.586864+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Product Manager",
           "url": "https://builtinchicago.org/job/product-manager/12094482",
           "location": "",
           "firm": "Built In Chicago \u2014 Product",
@@ -1012,6 +1012,16 @@
           "is_new": false
         },
         {
+          "title": "Product Management Associate II",
+          "url": "https://builtinchicago.org/job/product-associate-ii/11956015",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Product",
+          "department": "product_management",
+          "_hash": "6cba336df0f9",
+          "discovered_at": "2026-12-04T11:27:48.688222+00:00",
+          "is_new": true
+        },
+        {
           "title": "Product Manager ( Remote)",
           "url": "https://builtinchicago.org/job/product-manager-remote/11622302",
           "location": "",
@@ -1048,16 +1058,6 @@
           "firm": "Built In Chicago \u2014 Product",
           "department": "product_management",
           "_hash": "0e656f4fa9f2",
-          "discovered_at": "2026-09-03T22:10:59.586864+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Staff Product Manager",
-          "url": "https://builtinchicago.org/job/staff-product-manager/11853912",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Product",
-          "department": "product_management",
-          "_hash": "8975fc45d372",
           "discovered_at": "2026-09-03T22:10:59.586864+00:00",
           "is_new": false
         },
@@ -1132,16 +1132,6 @@
           "is_new": false
         },
         {
-          "title": "Product Manager II",
-          "url": "https://builtinchicago.org/job/product-manager-ii/11675233",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Product",
-          "department": "product_management",
-          "_hash": "892de7a9ccd3",
-          "discovered_at": "2026-09-24T18:16:26.164366+00:00",
-          "is_new": false
-        },
-        {
           "title": "Staff Product Manager, Growth & E-commerce Experimentation",
           "url": "https://builtinchicago.org/job/staff-product-manager-growth-e-commerce-experimentation/11605116",
           "location": "",
@@ -1149,16 +1139,6 @@
           "department": "product_management",
           "_hash": "137c7555eb1a",
           "discovered_at": "2026-10-10T02:05:03.003273+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Senior Product Manager, Enterprise (Remote)",
-          "url": "https://builtinchicago.org/job/senior-product-manager-enterprise-remote/11564159",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Product",
-          "department": "product_management",
-          "_hash": "befc596e03fa",
-          "discovered_at": "2026-10-08T02:28:57.953813+00:00",
           "is_new": false
         },
         {
@@ -1332,16 +1312,6 @@
           "is_new": false
         },
         {
-          "title": "Product Manager",
-          "url": "https://builtinchicago.org/job/product-manager-members/9441532",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Product",
-          "department": "product_management",
-          "_hash": "0e656f4fa9f2",
-          "discovered_at": "2026-09-03T22:10:59.586864+00:00",
-          "is_new": false
-        },
-        {
           "title": "Senior Product Manager, Payments",
           "url": "https://builtinchicago.org/job/senior-product-manager-payments/10108730",
           "location": "",
@@ -1349,6 +1319,16 @@
           "department": "product_management",
           "_hash": "75532b7f741f",
           "discovered_at": "2026-12-03T16:22:32.213215+00:00",
+          "is_new": false
+        },
+        {
+          "title": "Product Manager",
+          "url": "https://builtinchicago.org/job/product-manager/9273778",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Product",
+          "department": "product_management",
+          "_hash": "0e656f4fa9f2",
+          "discovered_at": "2026-09-03T22:10:59.586864+00:00",
           "is_new": false
         }
       ]
@@ -1365,7 +1345,7 @@
           "department": "customer_success",
           "_hash": "cfdcdaed8680",
           "discovered_at": "2026-12-03T22:00:49.952888+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Customer Education Specialist | Housing",
@@ -1518,6 +1498,96 @@
           "is_new": false
         },
         {
+          "title": "(US) Customer Success Manager - 8 Month Contract - West",
+          "url": "https://builtinchicago.org/job/us-customer-success-manager-8-month-contract-west/12824832",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Customer Success",
+          "department": "customer_success",
+          "_hash": "35b877c79b3b",
+          "discovered_at": "2026-12-04T11:27:48.688222+00:00",
+          "is_new": true
+        },
+        {
+          "title": "Customer Success Manager, Mid-Market",
+          "url": "https://builtinchicago.org/job/customer-success-manager-mid-market/12824629",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Customer Success",
+          "department": "customer_success",
+          "_hash": "732d8e2a0001",
+          "discovered_at": "2026-12-04T11:27:48.688222+00:00",
+          "is_new": true
+        },
+        {
+          "title": "Customer Support Specialist, B2B and Healthcare",
+          "url": "https://builtinchicago.org/job/customer-support-specialist-b2b-and-healthcare/12824378",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Customer Success",
+          "department": "customer_success",
+          "_hash": "9518f329115b",
+          "discovered_at": "2026-12-04T11:27:48.688222+00:00",
+          "is_new": true
+        },
+        {
+          "title": "Sr Customer Success Executive",
+          "url": "https://builtinchicago.org/job/sr-customer-success-executive/12821588",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Customer Success",
+          "department": "customer_success",
+          "_hash": "be93d90fada2",
+          "discovered_at": "2026-12-04T11:27:48.688222+00:00",
+          "is_new": true
+        },
+        {
+          "title": "Director, Customer Success",
+          "url": "https://builtinchicago.org/job/director-customer-success/12820892",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Customer Success",
+          "department": "customer_success",
+          "_hash": "776b7b7db627",
+          "discovered_at": "2026-11-25T05:15:27.399572+00:00",
+          "is_new": false
+        },
+        {
+          "title": "Customer Success Manager",
+          "url": "https://builtinchicago.org/job/customer-success-manager/12820894",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Customer Success",
+          "department": "customer_success",
+          "_hash": "f93957d7c2da",
+          "discovered_at": "2026-10-01T19:19:53.978569+00:00",
+          "is_new": false
+        },
+        {
+          "title": "Sr. Client Success Manager - Telehealth",
+          "url": "https://builtinchicago.org/job/sr-client-success-manager-telehealth/12818407",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Customer Success",
+          "department": "customer_success",
+          "_hash": "cbe3f6f97975",
+          "discovered_at": "2026-12-04T11:27:48.688222+00:00",
+          "is_new": true
+        },
+        {
+          "title": "Senior Clinical Customer Success Manager, Inpatient Flow",
+          "url": "https://builtinchicago.org/job/senior-clinical-customer-success-manager-inpatient-flow/12816264",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Customer Success",
+          "department": "customer_success",
+          "_hash": "cab86804243b",
+          "discovered_at": "2026-12-04T11:27:48.688222+00:00",
+          "is_new": true
+        },
+        {
+          "title": "Director of Customer Success",
+          "url": "https://builtinchicago.org/job/director-customer-success/11238847",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Customer Success",
+          "department": "customer_success",
+          "_hash": "7080a82c5333",
+          "discovered_at": "2026-10-01T19:19:53.978569+00:00",
+          "is_new": false
+        },
+        {
           "title": "Manager, Account Management & Client Solutions - BeneCard PBF",
           "url": "https://builtinchicago.org/job/manager-account-management-client-solutions-benecard-pbf/11993170",
           "location": "",
@@ -1525,7 +1595,7 @@
           "department": "customer_success",
           "_hash": "d4d4e6c7c0f8",
           "discovered_at": "2026-12-03T22:00:49.952888+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Sr. Client Success Leader",
@@ -1534,16 +1604,6 @@
           "firm": "Built In Chicago \u2014 Customer Success",
           "department": "customer_success",
           "_hash": "7cee7fb067d5",
-          "discovered_at": "2026-12-03T16:22:32.213215+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Customer Success Executive",
-          "url": "https://builtinchicago.org/job/customer-success-executive/12290332",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Customer Success",
-          "department": "customer_success",
-          "_hash": "b3bda58decf8",
           "discovered_at": "2026-12-03T16:22:32.213215+00:00",
           "is_new": false
         },
@@ -1565,16 +1625,6 @@
           "department": "customer_success",
           "_hash": "4d5ff11b35c2",
           "discovered_at": "2026-12-02T18:01:02.030391+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Senior Director, Customer Experience and Strategic Execution",
-          "url": "https://builtinchicago.org/job/senior-director-customer-experience-and-strategic-execution/12730835",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Customer Success",
-          "department": "customer_success",
-          "_hash": "ff940967eca8",
-          "discovered_at": "2026-12-02T12:18:42.468195+00:00",
           "is_new": false
         },
         {
@@ -1918,16 +1968,6 @@
           "is_new": false
         },
         {
-          "title": "Director of Customer Success",
-          "url": "https://builtinchicago.org/job/director-customer-success/11238847",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Customer Success",
-          "department": "customer_success",
-          "_hash": "7080a82c5333",
-          "discovered_at": "2026-10-01T19:19:53.978569+00:00",
-          "is_new": false
-        },
-        {
           "title": "Associate Customer Success Manager",
           "url": "https://builtinchicago.org/job/associate-customer-success-manager/12131702",
           "location": "",
@@ -1955,66 +1995,6 @@
           "department": "customer_success",
           "_hash": "7080a82c5333",
           "discovered_at": "2026-10-01T19:19:53.978569+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Customer Experience Support Analyst",
-          "url": "https://builtinchicago.org/job/customer-experience-support-analyst/12118017",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Customer Success",
-          "department": "customer_success",
-          "_hash": "062df2af7b09",
-          "discovered_at": "2026-11-07T02:33:38.759995+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Customer Systems Analyst",
-          "url": "https://builtinchicago.org/job/customer-systems-analyst/12000243",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Customer Success",
-          "department": "customer_success",
-          "_hash": "9dd9a9c4e7d7",
-          "discovered_at": "2026-10-31T02:00:42.842561+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Customer Success Manager, US",
-          "url": "https://builtinchicago.org/job/customer-success-manager-us/12000134",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Customer Success",
-          "department": "customer_success",
-          "_hash": "a1f9dfe0ad31",
-          "discovered_at": "2026-10-31T02:00:42.842561+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Client Success Manager",
-          "url": "https://builtinchicago.org/job/client-success-manager/11975112",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Customer Success",
-          "department": "customer_success",
-          "_hash": "1914c7c46c8e",
-          "discovered_at": "2026-10-01T19:19:53.978569+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Senior SaaS Client Relationship Manager - Vision/Optical/Optometry/Software",
-          "url": "https://builtinchicago.org/job/senior-saas-client-relationship-manager/11963980",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Customer Success",
-          "department": "customer_success",
-          "_hash": "c2ad1b1fa543",
-          "discovered_at": "2026-11-18T04:02:38.921675+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Customer Success Coordinator",
-          "url": "https://builtinchicago.org/job/customer-success-coordinator/11943506",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Customer Success",
-          "department": "customer_success",
-          "_hash": "45626c383669",
-          "discovered_at": "2026-10-29T02:06:13.045381+00:00",
           "is_new": false
         }
       ]
