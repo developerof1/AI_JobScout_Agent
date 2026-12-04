@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-04T11:27:48.688222+00:00",
+  "last_run": "2026-12-04T21:52:17.908336+00:00",
   "firms": [
     {
       "name": "Built In Chicago \u2014 Project/Program Management",
@@ -64,6 +64,16 @@
           "_hash": "2da408c60be2",
           "discovered_at": "2026-11-06T03:07:15.251342+00:00",
           "is_new": false
+        },
+        {
+          "title": "Senior Project Manager - Medical Devices",
+          "url": "https://builtinchicago.org/job/senior-project-manager-medical-devices/12839171",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Project/Program Management",
+          "department": "program_management",
+          "_hash": "f50edcd99bab",
+          "discovered_at": "2026-12-04T21:52:17.908336+00:00",
+          "is_new": true
         },
         {
           "title": "Project Manager - United Concordia Dental",
@@ -166,6 +176,16 @@
           "is_new": false
         },
         {
+          "title": "Supply Chain Program Management, Program Manager II",
+          "url": "https://builtinchicago.org/job/supply-chain-program-management-program-manager-ii/12834661",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Project/Program Management",
+          "department": "program_management",
+          "_hash": "10854c653ada",
+          "discovered_at": "2026-12-04T21:52:17.908336+00:00",
+          "is_new": true
+        },
+        {
           "title": "Senior Manager Performance & Project Management - eCOA",
           "url": "https://builtinchicago.org/job/senior-manager-performance-project-management-ecoa/12824967",
           "location": "",
@@ -173,16 +193,6 @@
           "department": "program_management",
           "_hash": "eb45a76eb97d",
           "discovered_at": "2026-12-04T11:27:48.688222+00:00",
-          "is_new": true
-        },
-        {
-          "title": "Director Performance & Project Management-EST or CST",
-          "url": "https://builtinchicago.org/job/director-performance-project-management-est-or-cst/12781970",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Project/Program Management",
-          "department": "program_management",
-          "_hash": "aa99c435cafa",
-          "discovered_at": "2026-12-03T22:00:49.952888+00:00",
           "is_new": false
         },
         {
@@ -193,7 +203,7 @@
           "department": "program_management",
           "_hash": "ea28a35a57be",
           "discovered_at": "2026-12-04T11:27:48.688222+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Program Manager, Global Communities",
@@ -203,7 +213,7 @@
           "department": "program_management",
           "_hash": "253a7e2f453a",
           "discovered_at": "2026-12-04T11:27:48.688222+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Sr. Program Manager - Digital Supply Chain",
@@ -213,7 +223,7 @@
           "department": "program_management",
           "_hash": "9ef3d8fb5675",
           "discovered_at": "2026-12-04T11:27:48.688222+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "CRM Sr. Associate - Project Manager",
@@ -446,16 +456,6 @@
           "is_new": false
         },
         {
-          "title": "Program Manager, Performance Improvement",
-          "url": "https://builtinchicago.org/job/program-manager-performance-improvement/12207501",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Project/Program Management",
-          "department": "program_management",
-          "_hash": "440289a5146b",
-          "discovered_at": "2026-11-12T21:22:11.730820+00:00",
-          "is_new": false
-        },
-        {
           "title": "Implementation Project Manager",
           "url": "https://builtinchicago.org/job/implementation-project-manager/12195287",
           "location": "",
@@ -554,16 +554,6 @@
           "_hash": "150480a779dd",
           "discovered_at": "2026-11-12T03:36:14.053860+00:00",
           "is_new": false
-        },
-        {
-          "title": "Senior Advisor, Project Management",
-          "url": "https://builtinchicago.org/job/senior-advisor-project-management/11749479",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Project/Program Management",
-          "department": "program_management",
-          "_hash": "b09e371b0666",
-          "discovered_at": "2026-11-12T03:36:14.053860+00:00",
-          "is_new": false
         }
       ]
     },
@@ -602,8 +592,18 @@
           "is_new": false
         },
         {
+          "title": "Growth Product Manager, Member Journey",
+          "url": "https://builtinchicago.org/job/growth-product-manager-member-journey/12874459",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Product",
+          "department": "product_management",
+          "_hash": "2d0edda09139",
+          "discovered_at": "2026-12-04T21:52:17.908336+00:00",
+          "is_new": true
+        },
+        {
           "title": "Strategic Product Manager",
-          "url": "https://builtinchicago.org/job/strategic-product-manager/12245446",
+          "url": "https://builtinchicago.org/job/strategic-product-manager/12849573",
           "location": "",
           "firm": "Built In Chicago \u2014 Product",
           "department": "product_management",
@@ -662,6 +662,26 @@
           "is_new": false
         },
         {
+          "title": "Senior Product Manager II, Platform",
+          "url": "https://builtinchicago.org/job/senior-product-manager-ii-platform/12876637",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Product",
+          "department": "product_management",
+          "_hash": "f547f7307f37",
+          "discovered_at": "2026-12-04T21:52:17.908336+00:00",
+          "is_new": true
+        },
+        {
+          "title": "Product Manager, Ignite Member Operations",
+          "url": "https://builtinchicago.org/job/product-manager-ignite-member-operations/12865453",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Product",
+          "department": "product_management",
+          "_hash": "8bd9dc904adb",
+          "discovered_at": "2026-12-04T21:52:17.908336+00:00",
+          "is_new": true
+        },
+        {
           "title": "Senior Product Manager, Commercial",
           "url": "https://builtinchicago.org/job/senior-product-manager-commercial/12821262",
           "location": "",
@@ -669,7 +689,7 @@
           "department": "product_management",
           "_hash": "89598d9f6059",
           "discovered_at": "2026-12-04T11:27:48.688222+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Senior Product Manager",
@@ -1019,7 +1039,7 @@
           "department": "product_management",
           "_hash": "6cba336df0f9",
           "discovered_at": "2026-12-04T11:27:48.688222+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Product Manager ( Remote)",
@@ -1438,6 +1458,16 @@
           "is_new": false
         },
         {
+          "title": "Account Executive, Customer Success - Partnerships",
+          "url": "https://builtinchicago.org/job/account-executive-customer-success-partnerships/12852445",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Customer Success",
+          "department": "customer_success",
+          "_hash": "830ec2e3b313",
+          "discovered_at": "2026-12-04T21:52:17.908336+00:00",
+          "is_new": true
+        },
+        {
           "title": "Customer Success Manager",
           "url": "https://builtinchicago.org/job/customer-success-manager/12418359",
           "location": "",
@@ -1505,7 +1535,7 @@
           "department": "customer_success",
           "_hash": "35b877c79b3b",
           "discovered_at": "2026-12-04T11:27:48.688222+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Customer Success Manager, Mid-Market",
@@ -1515,7 +1545,7 @@
           "department": "customer_success",
           "_hash": "732d8e2a0001",
           "discovered_at": "2026-12-04T11:27:48.688222+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Customer Support Specialist, B2B and Healthcare",
@@ -1525,7 +1555,7 @@
           "department": "customer_success",
           "_hash": "9518f329115b",
           "discovered_at": "2026-12-04T11:27:48.688222+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Sr Customer Success Executive",
@@ -1535,7 +1565,7 @@
           "department": "customer_success",
           "_hash": "be93d90fada2",
           "discovered_at": "2026-12-04T11:27:48.688222+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Director, Customer Success",
@@ -1565,7 +1595,7 @@
           "department": "customer_success",
           "_hash": "cbe3f6f97975",
           "discovered_at": "2026-12-04T11:27:48.688222+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Senior Clinical Customer Success Manager, Inpatient Flow",
@@ -1575,7 +1605,7 @@
           "department": "customer_success",
           "_hash": "cab86804243b",
           "discovered_at": "2026-12-04T11:27:48.688222+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Director of Customer Success",
@@ -1775,16 +1805,6 @@
           "department": "customer_success",
           "_hash": "5ecdb56ec1cc",
           "discovered_at": "2026-11-24T01:31:58.909432+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Account Manager, Customer Success - West Coast",
-          "url": "https://builtinchicago.org/job/account-manager/12394370",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Customer Success",
-          "department": "customer_success",
-          "_hash": "521fd291746e",
-          "discovered_at": "2026-12-02T12:18:42.468195+00:00",
           "is_new": false
         },
         {
