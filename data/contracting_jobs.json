@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-05T04:06:04.040103+00:00",
+  "last_run": "2026-12-05T21:45:55.439752+00:00",
   "firms": [
     {
       "name": "LaSalle Network",
@@ -493,16 +493,6 @@
           "department": null,
           "_hash": "2a52f947e87a",
           "discovered_at": "2026-11-16T23:14:58.295141+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Estimator / Project Manager- Trade Shows",
-          "url": "https://aquent.com/find-work/214229",
-          "location": "Maumee, OH",
-          "firm": "Aquent",
-          "department": null,
-          "_hash": "9cb2cf8634fe",
-          "discovered_at": "2026-12-04T11:28:44.536413+00:00",
           "is_new": false
         },
         {
