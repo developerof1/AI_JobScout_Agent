@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-05T21:46:53.254990+00:00",
+  "last_run": "2026-12-06T03:43:11.345640+00:00",
   "firms": [
     {
       "name": "Built In Chicago \u2014 Project/Program Management",
@@ -183,7 +183,7 @@
           "department": "program_management",
           "_hash": "3162077450d4",
           "discovered_at": "2026-12-05T21:46:53.254990+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Construction Project Manager, Medical Devices, Portland Metro",
@@ -543,7 +543,7 @@
           "department": "program_management",
           "_hash": "dd8baf2f3ed4",
           "discovered_at": "2026-12-05T21:46:53.254990+00:00",
-          "is_new": true
+          "is_new": false
         }
       ]
     },
@@ -1545,7 +1545,7 @@
           "department": "customer_success",
           "_hash": "783f4cab6ef5",
           "discovered_at": "2026-12-05T21:46:53.254990+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Head of Client Success, Wellbeing",
@@ -1555,7 +1555,7 @@
           "department": "customer_success",
           "_hash": "97226db910ec",
           "discovered_at": "2026-12-05T21:46:53.254990+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Senior Client Engagement Manager",
@@ -1985,7 +1985,7 @@
           "department": "customer_success",
           "_hash": "80694c4eb706",
           "discovered_at": "2026-12-05T21:46:53.254990+00:00",
-          "is_new": true
+          "is_new": false
         }
       ]
     }
