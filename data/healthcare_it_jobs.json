@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-06T03:43:11.345640+00:00",
+  "last_run": "2026-12-06T21:40:41.804450+00:00",
   "firms": [
     {
       "name": "Built In Chicago \u2014 Project/Program Management",
@@ -534,16 +534,6 @@
           "_hash": "150480a779dd",
           "discovered_at": "2026-11-12T03:36:14.053860+00:00",
           "is_new": false
-        },
-        {
-          "title": "Symphony Project Manager PMO/IT",
-          "url": "https://builtinchicago.org/job/symphony-project-manager-pmo-it/11702495",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Project/Program Management",
-          "department": "program_management",
-          "_hash": "dd8baf2f3ed4",
-          "discovered_at": "2026-12-05T21:46:53.254990+00:00",
-          "is_new": false
         }
       ]
     },
@@ -599,16 +589,6 @@
           "department": "product_management",
           "_hash": "7073cfdaad83",
           "discovered_at": "2026-11-27T04:47:07.295601+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Senior Product Manager \u2014 Conversational AI for Care Navigation",
-          "url": "https://builtinchicago.org/job/senior-product-manager-conversational-ai-care-navigation/12524608",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Product",
-          "department": "product_management",
-          "_hash": "99b4d1086096",
-          "discovered_at": "2026-11-26T22:52:21.413498+00:00",
           "is_new": false
         },
         {
