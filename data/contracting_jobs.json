@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-08T03:24:00.337249+00:00",
+  "last_run": "2026-12-08T08:03:23.692417+00:00",
   "firms": [
     {
       "name": "LaSalle Network",
@@ -54,7 +54,7 @@
           "department": null,
           "_hash": "d07d81f54256",
           "discovered_at": "2026-12-08T03:24:00.337249+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "senior it project manager",
@@ -64,7 +64,7 @@
           "department": null,
           "_hash": "d07d81f54256",
           "discovered_at": "2026-12-08T03:24:00.337249+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "project manager- healthcare applications",
@@ -74,7 +74,7 @@
           "department": null,
           "_hash": "95b1b02967f8",
           "discovered_at": "2026-12-08T03:24:00.337249+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "senior concrete construction project manager",
@@ -256,7 +256,7 @@
           "department": null,
           "_hash": "356e6eb6c8e2",
           "discovered_at": "2026-12-08T03:24:00.337249+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Project Manager \u2013 Senior",
@@ -366,7 +366,7 @@
           "department": null,
           "_hash": "2ce740dbf897",
           "discovered_at": "2026-12-08T03:24:00.337249+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Program Manager III",
