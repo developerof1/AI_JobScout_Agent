@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-08T08:03:23.692417+00:00",
+  "last_run": "2026-12-09T00:35:51.090279+00:00",
   "firms": [
     {
       "name": "LaSalle Network",
@@ -40,12 +40,33 @@
     {
       "name": "Peterson Technology Partners",
       "url": "https://www.ptechpartners.com/jobs/",
-      "jobs": []
+      "jobs": [
+        {
+          "title": "Senior Technical Project Manager \u2013 Agile / Hardware & Software Delivery",
+          "url": "https://www.ptechpartners.com/job/irving-tx/senior-technical-project-manager-agile-hardware-software-delivery/106388",
+          "location": "",
+          "firm": "Peterson Technology Partners",
+          "department": null,
+          "_hash": "22ddbc9a0445",
+          "discovered_at": "2026-12-09T00:35:51.090279+00:00",
+          "is_new": true
+        }
+      ]
     },
     {
       "name": "Randstad",
       "url": "https://www.randstadusa.com/jobs/q-project-manager/illinois/chicago/mi-25/",
       "jobs": [
+        {
+          "title": "global pdm/plm project manager",
+          "url": "https://www.randstadusa.com/jobs/4/1368180/global-pdm-plm-project-manager_lincolnshire/",
+          "location": "",
+          "firm": "Randstad",
+          "department": null,
+          "_hash": "b8f280eb9a47",
+          "discovered_at": "2026-12-09T00:35:51.090279+00:00",
+          "is_new": true
+        },
         {
           "title": "senior it project manager",
           "url": "https://www.randstadusa.com/jobs/4/1388687/senior-it-project-manager_san-francisco/",
@@ -97,6 +118,16 @@
           "is_new": false
         },
         {
+          "title": "it project manager: iii",
+          "url": "https://www.randstadusa.com/jobs/4/1388908/it-project-manager%3A-iii_conyers/",
+          "location": "",
+          "firm": "Randstad",
+          "department": null,
+          "_hash": "c10483cf65de",
+          "discovered_at": "2026-12-09T00:35:51.090279+00:00",
+          "is_new": true
+        },
+        {
           "title": "program manager ii",
           "url": "https://www.randstadusa.com/jobs/308/ab_5186040/program-manager-ii_fort-lauderdale/",
           "location": "",
@@ -115,6 +146,16 @@
           "_hash": "c6f6fedc7fae",
           "discovered_at": "2026-12-03T22:02:28.402636+00:00",
           "is_new": false
+        },
+        {
+          "title": "product manager: iv (lead)",
+          "url": "https://www.randstadusa.com/jobs/4/1389068/product-manager%3A-iv-lead_new-york/",
+          "location": "",
+          "firm": "Randstad",
+          "department": null,
+          "_hash": "006050ab2d0b",
+          "discovered_at": "2026-12-09T00:35:51.090279+00:00",
+          "is_new": true
         },
         {
           "title": "saas engineer / product manager",
@@ -223,24 +264,14 @@
           "is_new": false
         },
         {
-          "title": "Sr. AI Project Manager",
-          "url": "https://mondo.com/jobs/job/sr-ai-project-manager-baltimore-md-21231-33684062/c08586e3-ece8-11f1-922c-0242db9b5dbc",
+          "title": "Global Digital Project Manager",
+          "url": "https://mondo.com/jobs/job/global-digital-project-manager-baltimore-md-21231-33694911/b7766d66-ee72-11f1-af48-0242663b9cdc",
           "location": "Baltimore, MD, 21231",
           "firm": "Mondo",
           "department": null,
-          "_hash": "dae8d3bac5af",
-          "discovered_at": "2026-12-04T11:28:44.536413+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Program Manager",
-          "url": "https://mondo.com/jobs/job/program-manager-boston-ma-02108-33688192/d76a35f7-ed98-11f1-922c-0242db9b5dbc",
-          "location": "Boston, MA, 02108",
-          "firm": "Mondo",
-          "department": null,
-          "_hash": "57da3fded7aa",
-          "discovered_at": "2026-12-04T21:51:10.696560+00:00",
-          "is_new": false
+          "_hash": "54d77bd6f760",
+          "discovered_at": "2026-12-09T00:35:51.090279+00:00",
+          "is_new": true
         }
       ]
     },
@@ -248,6 +279,26 @@
       "name": "Epitec",
       "url": "https://epitec.com/wp-json/matador/v1/jobs/job-listings",
       "jobs": [
+        {
+          "title": "Project Manager 1",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/project-manager-1-109149/",
+          "location": "Plano",
+          "firm": "Epitec",
+          "department": null,
+          "_hash": "4b3cebdb6b6e",
+          "discovered_at": "2026-12-09T00:35:51.090279+00:00",
+          "is_new": true
+        },
+        {
+          "title": "Media Operations Project Manager",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/media-operations-project-manager-109141/",
+          "location": "San Francisco",
+          "firm": "Epitec",
+          "department": null,
+          "_hash": "f2077866f22a",
+          "discovered_at": "2026-12-09T00:35:51.090279+00:00",
+          "is_new": true
+        },
         {
           "title": "IT Project Manager",
           "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/it-project-manager-109120/",
@@ -257,6 +308,16 @@
           "_hash": "356e6eb6c8e2",
           "discovered_at": "2026-12-08T03:24:00.337249+00:00",
           "is_new": false
+        },
+        {
+          "title": "Technical Project Manager",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/technical-project-manager-109114/",
+          "location": "Boston",
+          "firm": "Epitec",
+          "department": null,
+          "_hash": "d898022a3653",
+          "discovered_at": "2026-12-09T00:35:51.090279+00:00",
+          "is_new": true
         },
         {
           "title": "Project Manager \u2013 Senior",
@@ -276,16 +337,6 @@
           "department": null,
           "_hash": "89f8f341e2e0",
           "discovered_at": "2026-12-03T16:19:41.161379+00:00",
-          "is_new": false
-        },
-        {
-          "title": "ID \u2013 DHW \u2013 Project Manager",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/id-dhw-project-manager-108998/",
-          "location": "Boise",
-          "firm": "Epitec",
-          "department": null,
-          "_hash": "eb82be8c2d3e",
-          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
           "is_new": false
         },
         {
@@ -325,26 +376,6 @@
           "firm": "Epitec",
           "department": null,
           "_hash": "1ac1066db743",
-          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Project Manager",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/project-manager-108302/",
-          "location": "San Francisco",
-          "firm": "Epitec",
-          "department": null,
-          "_hash": "114669e9501f",
-          "discovered_at": "2026-10-26T19:46:30.868532+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Localization Project Manager II",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/localization-project-manager-ii-108217/",
-          "location": "Austin",
-          "firm": "Epitec",
-          "department": null,
-          "_hash": "6c7744b8ef6f",
           "discovered_at": "2026-12-02T18:02:46.265402+00:00",
           "is_new": false
         },
@@ -454,6 +485,26 @@
       "name": "Aquent",
       "url": "",
       "jobs": [
+        {
+          "title": "Project Manager",
+          "url": "https://aquent.com/find-work/215006",
+          "location": "Philadelphia, PA",
+          "firm": "Aquent",
+          "department": null,
+          "_hash": "c6e0fc3709c3",
+          "discovered_at": "2026-11-19T22:01:01.673005+00:00",
+          "is_new": false
+        },
+        {
+          "title": "Associate Project Manager- Marketing",
+          "url": "https://aquent.com/find-work/215004",
+          "location": "San Francisco, CA",
+          "firm": "Aquent",
+          "department": null,
+          "_hash": "08372af75bb7",
+          "discovered_at": "2026-12-09T00:35:51.090279+00:00",
+          "is_new": true
+        },
         {
           "title": "Project Manager",
           "url": "https://aquent.com/find-work/214923",
