@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-09T00:35:51.090279+00:00",
+  "last_run": "2026-12-09T07:30:02.259461+00:00",
   "firms": [
     {
       "name": "LaSalle Network",
@@ -49,7 +49,7 @@
           "department": null,
           "_hash": "22ddbc9a0445",
           "discovered_at": "2026-12-09T00:35:51.090279+00:00",
-          "is_new": true
+          "is_new": false
         }
       ]
     },
@@ -65,7 +65,7 @@
           "department": null,
           "_hash": "b8f280eb9a47",
           "discovered_at": "2026-12-09T00:35:51.090279+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "senior it project manager",
@@ -125,7 +125,7 @@
           "department": null,
           "_hash": "c10483cf65de",
           "discovered_at": "2026-12-09T00:35:51.090279+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "program manager ii",
@@ -155,7 +155,7 @@
           "department": null,
           "_hash": "006050ab2d0b",
           "discovered_at": "2026-12-09T00:35:51.090279+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "saas engineer / product manager",
@@ -271,7 +271,7 @@
           "department": null,
           "_hash": "54d77bd6f760",
           "discovered_at": "2026-12-09T00:35:51.090279+00:00",
-          "is_new": true
+          "is_new": false
         }
       ]
     },
@@ -287,7 +287,7 @@
           "department": null,
           "_hash": "4b3cebdb6b6e",
           "discovered_at": "2026-12-09T00:35:51.090279+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Media Operations Project Manager",
@@ -297,7 +297,7 @@
           "department": null,
           "_hash": "f2077866f22a",
           "discovered_at": "2026-12-09T00:35:51.090279+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "IT Project Manager",
@@ -317,7 +317,7 @@
           "department": null,
           "_hash": "d898022a3653",
           "discovered_at": "2026-12-09T00:35:51.090279+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Project Manager \u2013 Senior",
@@ -503,7 +503,7 @@
           "department": null,
           "_hash": "08372af75bb7",
           "discovered_at": "2026-12-09T00:35:51.090279+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Project Manager",
@@ -553,16 +553,6 @@
           "department": null,
           "_hash": "3976dc27a137",
           "discovered_at": "2026-11-14T02:56:42.100088+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Program Manager (II)",
-          "url": "https://aquent.com/find-work/214451",
-          "location": "Atlanta, GA",
-          "firm": "Aquent",
-          "department": null,
-          "_hash": "2a52f947e87a",
-          "discovered_at": "2026-11-16T23:14:58.295141+00:00",
           "is_new": false
         },
         {
