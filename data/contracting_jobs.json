@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-09T07:30:02.259461+00:00",
+  "last_run": "2026-12-10T04:56:21.074496+00:00",
   "firms": [
     {
       "name": "LaSalle Network",
@@ -40,33 +40,12 @@
     {
       "name": "Peterson Technology Partners",
       "url": "https://www.ptechpartners.com/jobs/",
-      "jobs": [
-        {
-          "title": "Senior Technical Project Manager \u2013 Agile / Hardware & Software Delivery",
-          "url": "https://www.ptechpartners.com/job/irving-tx/senior-technical-project-manager-agile-hardware-software-delivery/106388",
-          "location": "",
-          "firm": "Peterson Technology Partners",
-          "department": null,
-          "_hash": "22ddbc9a0445",
-          "discovered_at": "2026-12-09T00:35:51.090279+00:00",
-          "is_new": false
-        }
-      ]
+      "jobs": []
     },
     {
       "name": "Randstad",
       "url": "https://www.randstadusa.com/jobs/q-project-manager/illinois/chicago/mi-25/",
       "jobs": [
-        {
-          "title": "global pdm/plm project manager",
-          "url": "https://www.randstadusa.com/jobs/4/1368180/global-pdm-plm-project-manager_lincolnshire/",
-          "location": "",
-          "firm": "Randstad",
-          "department": null,
-          "_hash": "b8f280eb9a47",
-          "discovered_at": "2026-12-09T00:35:51.090279+00:00",
-          "is_new": false
-        },
         {
           "title": "senior it project manager",
           "url": "https://www.randstadusa.com/jobs/4/1388687/senior-it-project-manager_san-francisco/",
@@ -116,6 +95,16 @@
           "_hash": "9f2a0a837ae6",
           "discovered_at": "2026-11-04T20:43:11.539612+00:00",
           "is_new": false
+        },
+        {
+          "title": "program manager iii",
+          "url": "https://www.randstadusa.com/jobs/308/ab_5202429/program-manager-iii_tampa/",
+          "location": "",
+          "firm": "Randstad",
+          "department": null,
+          "_hash": "abfb7e79c802",
+          "discovered_at": "2026-12-10T04:56:21.074496+00:00",
+          "is_new": true
         },
         {
           "title": "it project manager: iii",
@@ -290,16 +279,6 @@
           "is_new": false
         },
         {
-          "title": "Media Operations Project Manager",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/media-operations-project-manager-109141/",
-          "location": "San Francisco",
-          "firm": "Epitec",
-          "department": null,
-          "_hash": "f2077866f22a",
-          "discovered_at": "2026-12-09T00:35:51.090279+00:00",
-          "is_new": false
-        },
-        {
           "title": "IT Project Manager",
           "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/it-project-manager-109120/",
           "location": "Berkeley Heights",
@@ -378,6 +357,16 @@
           "_hash": "1ac1066db743",
           "discovered_at": "2026-12-02T18:02:46.265402+00:00",
           "is_new": false
+        },
+        {
+          "title": "Project Manager",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/project-manager-108302/",
+          "location": "San Francisco",
+          "firm": "Epitec",
+          "department": null,
+          "_hash": "114669e9501f",
+          "discovered_at": "2026-12-10T04:56:21.074496+00:00",
+          "is_new": true
         },
         {
           "title": "Technical Program & Project Management Specialist",
@@ -468,16 +457,6 @@
           "_hash": "b33ad3344b1c",
           "discovered_at": "2026-12-02T18:02:46.265402+00:00",
           "is_new": false
-        },
-        {
-          "title": "Product Manager 3",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/product-manager-3-108738/",
-          "location": "Plano",
-          "firm": "Epitec",
-          "department": null,
-          "_hash": "e1cabdb80a64",
-          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
-          "is_new": false
         }
       ]
     },
@@ -485,6 +464,16 @@
       "name": "Aquent",
       "url": "",
       "jobs": [
+        {
+          "title": "Pharma Project Manager",
+          "url": "https://aquent.com/find-work/215031",
+          "location": "Parsippany, NJ",
+          "firm": "Aquent",
+          "department": null,
+          "_hash": "0e1cfb8e64da",
+          "discovered_at": "2026-12-10T04:56:21.074496+00:00",
+          "is_new": true
+        },
         {
           "title": "Project Manager",
           "url": "https://aquent.com/find-work/215006",
