@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-10T04:57:17.776943+00:00",
+  "last_run": "2026-12-10T11:02:47.565941+00:00",
   "firms": [
     {
       "name": "Built In Chicago \u2014 Project/Program Management",
@@ -43,7 +43,7 @@
           "department": "program_management",
           "_hash": "06fac624ab72",
           "discovered_at": "2026-12-10T04:57:17.776943+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Project Manager, Measurement, IQVIA Digital",
@@ -53,7 +53,7 @@
           "department": "program_management",
           "_hash": "b7b580c5779d",
           "discovered_at": "2026-12-10T04:57:17.776943+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Senior Manager, Project Program Management",
@@ -63,7 +63,7 @@
           "department": "program_management",
           "_hash": "57fbb6b1cbb8",
           "discovered_at": "2026-12-10T04:57:17.776943+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Top  Companies in Chicago, IL Hiring Program & Project Management Roles",
@@ -193,7 +193,7 @@
           "department": "program_management",
           "_hash": "3d3f7072543f",
           "discovered_at": "2026-12-10T04:57:17.776943+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Customer Success Project Manager",
@@ -203,7 +203,7 @@
           "department": "program_management",
           "_hash": "83d5058426e2",
           "discovered_at": "2026-12-10T04:57:17.776943+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Pharmacy Implementation Program Manager",
@@ -213,17 +213,7 @@
           "department": "program_management",
           "_hash": "f70ce2fde229",
           "discovered_at": "2026-12-10T04:57:17.776943+00:00",
-          "is_new": true
-        },
-        {
-          "title": "Senior Program Manager, Pharmacy Operations",
-          "url": "https://builtinchicago.org/job/senior-program-manager-pharmacy-operations/13052257",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Project/Program Management",
-          "department": "program_management",
-          "_hash": "ed162dc67f51",
-          "discovered_at": "2026-12-10T04:57:17.776943+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Manager, Project Management",
@@ -603,7 +593,7 @@
           "department": "program_management",
           "_hash": "b1a6dfbe7b70",
           "discovered_at": "2026-12-10T04:57:17.776943+00:00",
-          "is_new": true
+          "is_new": false
         }
       ]
     },
@@ -649,16 +639,6 @@
           "department": "product_management",
           "_hash": "32b10b7a3d7d",
           "discovered_at": "2026-12-10T04:57:17.776943+00:00",
-          "is_new": true
-        },
-        {
-          "title": "Senior Product Manager",
-          "url": "https://builtinchicago.org/job/senior-product-manager/12959514",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Product",
-          "department": "product_management",
-          "_hash": "c7d27a680e58",
-          "discovered_at": "2026-09-03T22:10:59.586864+00:00",
           "is_new": false
         },
         {
@@ -668,6 +648,16 @@
           "firm": "Built In Chicago \u2014 Product",
           "department": "product_management",
           "_hash": "94a1b67371bd",
+          "discovered_at": "2026-09-03T22:10:59.586864+00:00",
+          "is_new": false
+        },
+        {
+          "title": "Senior Product Manager",
+          "url": "https://builtinchicago.org/job/senior-product-manager/12959514",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Product",
+          "department": "product_management",
+          "_hash": "c7d27a680e58",
           "discovered_at": "2026-09-03T22:10:59.586864+00:00",
           "is_new": false
         },
@@ -712,6 +702,16 @@
           "is_new": false
         },
         {
+          "title": "Staff Product Manager - Professional Experience",
+          "url": "https://builtinchicago.org/job/staff-product-manager-professional-experience/13095467",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Product",
+          "department": "product_management",
+          "_hash": "7828b098ed29",
+          "discovered_at": "2026-12-10T11:02:47.565941+00:00",
+          "is_new": true
+        },
+        {
           "title": "Senior Product Manager, Data Platform - Implementation",
           "url": "https://builtinchicago.org/job/senior-product-manager-data-platform-implementation/13083736",
           "location": "",
@@ -719,7 +719,7 @@
           "department": "product_management",
           "_hash": "4a5891ceeafc",
           "discovered_at": "2026-12-10T04:57:17.776943+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Product Manager",
@@ -739,7 +739,7 @@
           "department": "product_management",
           "_hash": "6092413af661",
           "discovered_at": "2026-12-10T04:57:17.776943+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Forward Deployed New Vertical Product Manager",
@@ -749,7 +749,7 @@
           "department": "product_management",
           "_hash": "6c030747ea3e",
           "discovered_at": "2026-12-10T04:57:17.776943+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Senior Product Manager, Patient Engagement & AI",
@@ -759,7 +759,7 @@
           "department": "product_management",
           "_hash": "381474a54c42",
           "discovered_at": "2026-12-10T04:57:17.776943+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Product Manager, Patient Experience",
@@ -769,27 +769,7 @@
           "department": "product_management",
           "_hash": "50aec4dcc539",
           "discovered_at": "2026-12-10T04:57:17.776943+00:00",
-          "is_new": true
-        },
-        {
-          "title": "Junior Product Manager, Patient Experience",
-          "url": "https://builtinchicago.org/job/junior-product-manager-patient-experience/13052347",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Product",
-          "department": "product_management",
-          "_hash": "7e7ed9eb884f",
-          "discovered_at": "2026-12-10T04:57:17.776943+00:00",
-          "is_new": true
-        },
-        {
-          "title": "Product Manager, EMR & Clinical Workflows",
-          "url": "https://builtinchicago.org/job/product-manager-emr-clinical-workflows/13052342",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Product",
-          "department": "product_management",
-          "_hash": "1a53e9d48324",
-          "discovered_at": "2026-12-10T04:57:17.776943+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Sr Product Manager, Pharmacy Network",
@@ -799,7 +779,7 @@
           "department": "product_management",
           "_hash": "4e82f8fcc595",
           "discovered_at": "2026-12-10T04:57:17.776943+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Senior Product Manager, Medication Adherence",
@@ -1312,16 +1292,6 @@
           "is_new": false
         },
         {
-          "title": "Product Manager",
-          "url": "https://builtinchicago.org/job/product-manager/11691945",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Product",
-          "department": "product_management",
-          "_hash": "0e656f4fa9f2",
-          "discovered_at": "2026-09-03T22:10:59.586864+00:00",
-          "is_new": false
-        },
-        {
           "title": "Staff Product Manager, Growth & E-commerce Experimentation",
           "url": "https://builtinchicago.org/job/staff-product-manager-growth-e-commerce-experimentation/11605116",
           "location": "",
@@ -1555,7 +1525,7 @@
           "department": "customer_success",
           "_hash": "91fc4d263bb9",
           "discovered_at": "2026-12-10T04:57:17.776943+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Account Executive, Customer Success - Partnerships",
@@ -1615,6 +1585,16 @@
           "department": "customer_success",
           "_hash": "a96266d8f10b",
           "discovered_at": "2026-12-10T04:57:17.776943+00:00",
+          "is_new": false
+        },
+        {
+          "title": "Vice President, Customer Success (Payor)",
+          "url": "https://builtinchicago.org/job/vice-president-customer-success-payor/13092358",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Customer Success",
+          "department": "customer_success",
+          "_hash": "2ddd99b87802",
+          "discovered_at": "2026-12-10T11:02:47.565941+00:00",
           "is_new": true
         },
         {
@@ -1625,7 +1605,7 @@
           "department": "customer_success",
           "_hash": "cbe3f6f97975",
           "discovered_at": "2026-12-10T04:57:17.776943+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Client Success Manager",
@@ -1645,7 +1625,7 @@
           "department": "customer_success",
           "_hash": "c362a4189fec",
           "discovered_at": "2026-12-10T04:57:17.776943+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Client Success Manager",
