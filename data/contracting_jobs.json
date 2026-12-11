@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-10T11:03:54.819078+00:00",
+  "last_run": "2026-12-11T06:59:33.826060+00:00",
   "firms": [
     {
       "name": "LaSalle Network",
@@ -40,7 +40,18 @@
     {
       "name": "Peterson Technology Partners",
       "url": "https://www.ptechpartners.com/jobs/",
-      "jobs": []
+      "jobs": [
+        {
+          "title": "Sr Healthcare Project Manager",
+          "url": "https://www.ptechpartners.com/job/remote-usa/sr-healthcare-project-manager/106350",
+          "location": "",
+          "firm": "Peterson Technology Partners",
+          "department": null,
+          "_hash": "56b71269930a",
+          "discovered_at": "2026-12-11T06:59:33.826060+00:00",
+          "is_new": true
+        }
+      ]
     },
     {
       "name": "Randstad",
@@ -87,6 +98,16 @@
           "is_new": false
         },
         {
+          "title": "it project manager ii",
+          "url": "https://www.randstadusa.com/jobs/4/1389613/it-project-manager-ii_san-francisco/",
+          "location": "",
+          "firm": "Randstad",
+          "department": null,
+          "_hash": "dc37701a2285",
+          "discovered_at": "2026-12-11T06:59:33.826060+00:00",
+          "is_new": true
+        },
+        {
           "title": "program manager",
           "url": "https://www.randstadusa.com/jobs/308/ab_5148026/program-manager_aurora/",
           "location": "",
@@ -105,6 +126,16 @@
           "_hash": "abfb7e79c802",
           "discovered_at": "2026-12-10T04:56:21.074496+00:00",
           "is_new": false
+        },
+        {
+          "title": "principal program manager",
+          "url": "https://www.randstadusa.com/jobs/4/1389599/principal-program-manager_durham/",
+          "location": "",
+          "firm": "Randstad",
+          "department": null,
+          "_hash": "ec23d7109cee",
+          "discovered_at": "2026-12-11T06:59:33.826060+00:00",
+          "is_new": true
         },
         {
           "title": "it project manager: iii",
@@ -251,16 +282,6 @@
           "_hash": "1a423db3a537",
           "discovered_at": "2026-11-27T04:47:46.702507+00:00",
           "is_new": false
-        },
-        {
-          "title": "Global Digital Project Manager",
-          "url": "https://mondo.com/jobs/job/global-digital-project-manager-baltimore-md-21231-33694911/b7766d66-ee72-11f1-af48-0242663b9cdc",
-          "location": "Baltimore, MD, 21231",
-          "firm": "Mondo",
-          "department": null,
-          "_hash": "54d77bd6f760",
-          "discovered_at": "2026-12-09T00:35:51.090279+00:00",
-          "is_new": false
         }
       ]
     },
@@ -275,26 +296,6 @@
           "firm": "Epitec",
           "department": null,
           "_hash": "4b3cebdb6b6e",
-          "discovered_at": "2026-12-09T00:35:51.090279+00:00",
-          "is_new": false
-        },
-        {
-          "title": "IT Project Manager",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/it-project-manager-109120/",
-          "location": "Berkeley Heights",
-          "firm": "Epitec",
-          "department": null,
-          "_hash": "356e6eb6c8e2",
-          "discovered_at": "2026-12-08T03:24:00.337249+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Technical Project Manager",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/technical-project-manager-109114/",
-          "location": "Boston",
-          "firm": "Epitec",
-          "department": null,
-          "_hash": "d898022a3653",
           "discovered_at": "2026-12-09T00:35:51.090279+00:00",
           "is_new": false
         },
@@ -369,6 +370,26 @@
           "is_new": false
         },
         {
+          "title": "Localization Project Manager II",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/localization-project-manager-ii-108217/",
+          "location": "Austin",
+          "firm": "Epitec",
+          "department": null,
+          "_hash": "6c7744b8ef6f",
+          "discovered_at": "2026-12-11T06:59:33.826060+00:00",
+          "is_new": true
+        },
+        {
+          "title": "IT Infrastructure Project Manager",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/it-infrastructure-project-manager-106514/",
+          "location": "",
+          "firm": "Epitec",
+          "department": null,
+          "_hash": "275944e09108",
+          "discovered_at": "2026-12-11T06:59:33.826060+00:00",
+          "is_new": true
+        },
+        {
           "title": "Technical Program & Project Management Specialist",
           "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/technical-program-project-management-specialist-106425/",
           "location": "Dearborn",
@@ -429,16 +450,6 @@
           "is_new": false
         },
         {
-          "title": "Program Manager III",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/program-manager-iii-108649/",
-          "location": "Cupertino",
-          "firm": "Epitec",
-          "department": null,
-          "_hash": "a1c5bd018b31",
-          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
-          "is_new": false
-        },
-        {
           "title": "Non-IT Project/Program Manager III",
           "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/non-it-project-program-manager-iii-107768/",
           "location": "Portland",
@@ -447,6 +458,16 @@
           "_hash": "bd6280b6c3f7",
           "discovered_at": "2026-10-16T17:51:04.691115+00:00",
           "is_new": false
+        },
+        {
+          "title": "Technical Program Product Manager III",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/technical-program-product-manager-iii-108599/",
+          "location": "Wilmington",
+          "firm": "Epitec",
+          "department": null,
+          "_hash": "79758bf679ea",
+          "discovered_at": "2026-12-11T06:59:33.826060+00:00",
+          "is_new": true
         },
         {
           "title": "Senior Product Manager \u2013 Settlements",
