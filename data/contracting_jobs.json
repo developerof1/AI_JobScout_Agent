@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-11T06:59:33.826060+00:00",
+  "last_run": "2026-12-11T11:57:24.762613+00:00",
   "firms": [
     {
       "name": "LaSalle Network",
@@ -49,7 +49,7 @@
           "department": null,
           "_hash": "56b71269930a",
           "discovered_at": "2026-12-11T06:59:33.826060+00:00",
-          "is_new": true
+          "is_new": false
         }
       ]
     },
@@ -105,16 +105,6 @@
           "department": null,
           "_hash": "dc37701a2285",
           "discovered_at": "2026-12-11T06:59:33.826060+00:00",
-          "is_new": true
-        },
-        {
-          "title": "program manager",
-          "url": "https://www.randstadusa.com/jobs/308/ab_5148026/program-manager_aurora/",
-          "location": "",
-          "firm": "Randstad",
-          "department": null,
-          "_hash": "9f2a0a837ae6",
-          "discovered_at": "2026-11-04T20:43:11.539612+00:00",
           "is_new": false
         },
         {
@@ -135,7 +125,7 @@
           "department": null,
           "_hash": "ec23d7109cee",
           "discovered_at": "2026-12-11T06:59:33.826060+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "it project manager: iii",
@@ -377,7 +367,7 @@
           "department": null,
           "_hash": "6c7744b8ef6f",
           "discovered_at": "2026-12-11T06:59:33.826060+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "IT Infrastructure Project Manager",
@@ -387,7 +377,7 @@
           "department": null,
           "_hash": "275944e09108",
           "discovered_at": "2026-12-11T06:59:33.826060+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Technical Program & Project Management Specialist",
@@ -467,7 +457,7 @@
           "department": null,
           "_hash": "79758bf679ea",
           "discovered_at": "2026-12-11T06:59:33.826060+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Senior Product Manager \u2013 Settlements",
