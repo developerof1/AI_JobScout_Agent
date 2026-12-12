@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-12T06:58:19.046847+00:00",
+  "last_run": "2026-12-12T12:09:25.829004+00:00",
   "firms": [
     {
       "name": "LaSalle Network",
@@ -277,7 +277,7 @@
           "department": null,
           "_hash": "9227e34bed6d",
           "discovered_at": "2026-12-12T06:58:19.046847+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Project Manager 1",
@@ -377,7 +377,7 @@
           "department": null,
           "_hash": "a43f3fcb6ff7",
           "discovered_at": "2026-12-12T06:58:19.046847+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Technical Program & Project Management Specialist",
@@ -467,7 +467,7 @@
           "department": null,
           "_hash": "1a755704bf6f",
           "discovered_at": "2026-12-12T06:58:19.046847+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Retail Product Manager",
@@ -477,7 +477,7 @@
           "department": null,
           "_hash": "350f1eb7ad7c",
           "discovered_at": "2026-12-12T06:58:19.046847+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Senior Product Manager \u2013 Settlements",
