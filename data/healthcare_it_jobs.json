@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-14T04:53:30.231833+00:00",
+  "last_run": "2026-12-14T10:28:33.811174+00:00",
   "firms": [
     {
       "name": "Built In Chicago \u2014 Project/Program Management",
@@ -193,16 +193,6 @@
           "department": "program_management",
           "_hash": "e6901ef0dfbc",
           "discovered_at": "2026-12-12T06:59:09.048738+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Senior Cloud Project Manager (Remote based)",
-          "url": "https://builtinchicago.org/job/senior-cloud-project-manager-remote-based/13177287",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Project/Program Management",
-          "department": "program_management",
-          "_hash": "cb4bad9cb3f1",
-          "discovered_at": "2026-12-11T07:00:35.509203+00:00",
           "is_new": false
         },
         {
@@ -573,7 +563,7 @@
           "department": "program_management",
           "_hash": "2310f6392bb1",
           "discovered_at": "2026-12-14T04:53:30.231833+00:00",
-          "is_new": true
+          "is_new": false
         }
       ]
     },
@@ -1565,16 +1555,6 @@
           "department": "customer_success",
           "_hash": "c3844a22cb7d",
           "discovered_at": "2026-12-14T04:53:30.231833+00:00",
-          "is_new": true
-        },
-        {
-          "title": "Director of Customer Operations",
-          "url": "https://builtinchicago.org/job/director-customer-operations/13224626",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Customer Success",
-          "department": "customer_success",
-          "_hash": "939c20bd889b",
-          "discovered_at": "2026-12-13T09:55:36.505633+00:00",
           "is_new": false
         },
         {
@@ -2034,6 +2014,16 @@
           "firm": "Built In Chicago \u2014 Customer Success",
           "department": "customer_success",
           "_hash": "7080a82c5333",
+          "discovered_at": "2026-10-01T19:19:53.978569+00:00",
+          "is_new": false
+        },
+        {
+          "title": "Customer Success Manager",
+          "url": "https://builtinchicago.org/job/customer-success-manager/12250273",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Customer Success",
+          "department": "customer_success",
+          "_hash": "f93957d7c2da",
           "discovered_at": "2026-10-01T19:19:53.978569+00:00",
           "is_new": false
         }
