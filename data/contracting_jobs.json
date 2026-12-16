@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-16T10:06:53.785138+00:00",
+  "last_run": "2026-12-16T22:04:47.081798+00:00",
   "firms": [
     {
       "name": "LaSalle Network",
@@ -12,16 +12,6 @@
           "firm": "LaSalle Network",
           "department": null,
           "_hash": "d8ac151b5f06",
-          "discovered_at": "2026-11-28T21:34:02.312436+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Senior Program Manager",
-          "url": "https://lasalleintel.com/jobs/senior-program-manager-163621/",
-          "location": "",
-          "firm": "LaSalle Network",
-          "department": null,
-          "_hash": "e87dd43e1584",
           "discovered_at": "2026-11-28T21:34:02.312436+00:00",
           "is_new": false
         },
@@ -40,18 +30,7 @@
     {
       "name": "Peterson Technology Partners",
       "url": "https://www.ptechpartners.com/jobs/",
-      "jobs": [
-        {
-          "title": "Technical Product Manager - Retool",
-          "url": "https://www.ptechpartners.com/job/chicago-il/technical-product-manager-retool/106363",
-          "location": "",
-          "firm": "Peterson Technology Partners",
-          "department": null,
-          "_hash": "9b92b7777493",
-          "discovered_at": "2026-12-15T16:25:48.011789+00:00",
-          "is_new": false
-        }
-      ]
+      "jobs": []
     },
     {
       "name": "Randstad",
@@ -115,16 +94,6 @@
           "department": null,
           "_hash": "267a9c97415f",
           "discovered_at": "2026-12-16T06:57:15.060162+00:00",
-          "is_new": false
-        },
-        {
-          "title": "it project manager ii",
-          "url": "https://www.randstadusa.com/jobs/4/1389613/it-project-manager-ii_san-francisco/",
-          "location": "",
-          "firm": "Randstad",
-          "department": null,
-          "_hash": "dc37701a2285",
-          "discovered_at": "2026-12-11T06:59:33.826060+00:00",
           "is_new": false
         },
         {
@@ -193,16 +162,6 @@
       "name": "Mondo",
       "url": "https://mondo.com/jobs/results/?geo=null&tag=null&type=null&division=null&company=null&industry=null&pageId=null&page=1",
       "jobs": [
-        {
-          "title": "Group Product Manager, Platforms",
-          "url": "https://mondo.com/jobs/job/group-product-manager-platforms-centerville-va-20120-32906970/5525d352-a6cb-11f1-b939-02420a6c7775",
-          "location": "Centerville, VA, 20120",
-          "firm": "Mondo",
-          "department": null,
-          "_hash": "8346b4237193",
-          "discovered_at": "2026-11-27T04:47:46.702507+00:00",
-          "is_new": false
-        },
         {
           "title": "Project Manager",
           "url": "https://mondo.com/jobs/job/project-manager-owings-mills-md-21117-32962969/b0b60051-a87a-11f1-8336-024201c20d84",
@@ -320,16 +279,6 @@
           "is_new": false
         },
         {
-          "title": "Project Manager 3",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/project-manager-3-108734/",
-          "location": "Plano",
-          "firm": "Epitec",
-          "department": null,
-          "_hash": "626f3c0163ef",
-          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
-          "is_new": false
-        },
-        {
           "title": "Project Manager, Talent Operations",
           "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/project-manager-talent-operations-108660/",
           "location": "Ashburn",
@@ -360,6 +309,26 @@
           "is_new": false
         },
         {
+          "title": "IT Program Manager",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/it-program-manager-109353/",
+          "location": "",
+          "firm": "Epitec",
+          "department": null,
+          "_hash": "2ce740dbf897",
+          "discovered_at": "2026-12-08T03:24:00.337249+00:00",
+          "is_new": false
+        },
+        {
+          "title": "Program Manager IV-",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/program-manager-iv-109315/",
+          "location": "Berkeley Heights",
+          "firm": "Epitec",
+          "department": null,
+          "_hash": "71a33a7f3243",
+          "discovered_at": "2026-12-16T22:04:47.081798+00:00",
+          "is_new": true
+        },
+        {
           "title": "Program Manager III",
           "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/program-manager-iii-109281/",
           "location": "Portland",
@@ -367,16 +336,6 @@
           "department": null,
           "_hash": "a1c5bd018b31",
           "discovered_at": "2026-12-02T18:02:46.265402+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Technical Program Product Manager II",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/technical-program-product-manager-ii-109220/",
-          "location": "Wilmington",
-          "firm": "Epitec",
-          "department": null,
-          "_hash": "1a755704bf6f",
-          "discovered_at": "2026-12-12T06:58:19.046847+00:00",
           "is_new": false
         },
         {
@@ -400,23 +359,13 @@
           "is_new": false
         },
         {
-          "title": "Program Manager I",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/program-manager-i-109040/",
-          "location": "Providence",
+          "title": "Technical Program Product Manager II",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/technical-program-product-manager-ii-109220/",
+          "location": "Wilmington",
           "firm": "Epitec",
           "department": null,
-          "_hash": "9fa1e1200791",
-          "discovered_at": "2026-12-03T16:19:41.161379+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Program Manager, Human Resources Compliance \u2013 Mid-Level",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/program-manager-human-resources-compliance-mid-level-108782/",
-          "location": "Framingham",
-          "firm": "Epitec",
-          "department": null,
-          "_hash": "385df83a01ae",
-          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
+          "_hash": "1a755704bf6f",
+          "discovered_at": "2026-12-12T06:58:19.046847+00:00",
           "is_new": false
         },
         {
