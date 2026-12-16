@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-15T16:25:48.011789+00:00",
+  "last_run": "2026-12-16T06:57:15.060162+00:00",
   "firms": [
     {
       "name": "LaSalle Network",
@@ -49,16 +49,6 @@
           "department": null,
           "_hash": "9b92b7777493",
           "discovered_at": "2026-12-15T16:25:48.011789+00:00",
-          "is_new": true
-        },
-        {
-          "title": "Project Manager",
-          "url": "https://www.ptechpartners.com/job/atlanta-ga/project-manager/106419",
-          "location": "",
-          "firm": "Peterson Technology Partners",
-          "department": null,
-          "_hash": "0d53a250641a",
-          "discovered_at": "2026-12-15T11:11:03.199765+00:00",
           "is_new": false
         }
       ]
@@ -116,6 +106,16 @@
           "_hash": "95b1b02967f8",
           "discovered_at": "2026-12-08T03:24:00.337249+00:00",
           "is_new": false
+        },
+        {
+          "title": "project manager",
+          "url": "https://www.randstadusa.com/jobs/4/1390291/project-manager_los-angeles/",
+          "location": "",
+          "firm": "Randstad",
+          "department": null,
+          "_hash": "267a9c97415f",
+          "discovered_at": "2026-12-16T06:57:15.060162+00:00",
+          "is_new": true
         },
         {
           "title": "it project manager ii",
@@ -360,16 +360,6 @@
           "is_new": false
         },
         {
-          "title": "Non-IT Project/Program Manager III",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/non-it-project-program-manager-iii-107768/",
-          "location": "Portland",
-          "firm": "Epitec",
-          "department": null,
-          "_hash": "bd6280b6c3f7",
-          "discovered_at": "2026-10-16T17:51:04.691115+00:00",
-          "is_new": false
-        },
-        {
           "title": "Program Manager III",
           "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/program-manager-iii-109281/",
           "location": "Portland",
@@ -377,6 +367,16 @@
           "department": null,
           "_hash": "a1c5bd018b31",
           "discovered_at": "2026-12-02T18:02:46.265402+00:00",
+          "is_new": false
+        },
+        {
+          "title": "Technical Program Product Manager II",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/technical-program-product-manager-ii-109220/",
+          "location": "Wilmington",
+          "firm": "Epitec",
+          "department": null,
+          "_hash": "1a755704bf6f",
+          "discovered_at": "2026-12-12T06:58:19.046847+00:00",
           "is_new": false
         },
         {
@@ -417,16 +417,6 @@
           "department": null,
           "_hash": "385df83a01ae",
           "discovered_at": "2026-12-02T18:02:46.265402+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Technical Program Product Manager II",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/technical-program-product-manager-ii-109220/",
-          "location": "Wilmington",
-          "firm": "Epitec",
-          "department": null,
-          "_hash": "1a755704bf6f",
-          "discovered_at": "2026-12-12T06:58:19.046847+00:00",
           "is_new": false
         },
         {
