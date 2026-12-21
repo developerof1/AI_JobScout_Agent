@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-21T01:50:25.568295+00:00",
+  "last_run": "2026-12-21T21:59:35.047012+00:00",
   "firms": [
     {
       "name": "LaSalle Network",
@@ -249,22 +249,22 @@
       "url": "https://epitec.com/wp-json/matador/v1/jobs/job-listings",
       "jobs": [
         {
+          "title": "Lead Project Manager \u2013 P5",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/lead-project-manager-p5-124291/",
+          "location": "Alpharetta",
+          "firm": "Epitec",
+          "department": null,
+          "_hash": "71c263c5f48f",
+          "discovered_at": "2026-12-21T21:59:35.047012+00:00",
+          "is_new": true
+        },
+        {
           "title": "PUC: IT Project Manager",
           "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/puc-it-project-manager-108996/",
           "location": "",
           "firm": "Epitec",
           "department": null,
           "_hash": "9f12ab614e43",
-          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Project Manager, Talent Operations",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/project-manager-talent-operations-108660/",
-          "location": "Ashburn",
-          "firm": "Epitec",
-          "department": null,
-          "_hash": "1ac1066db743",
           "discovered_at": "2026-12-02T18:02:46.265402+00:00",
           "is_new": false
         },
