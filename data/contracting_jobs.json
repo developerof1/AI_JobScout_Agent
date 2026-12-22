@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-22T03:42:57.253821+00:00",
+  "last_run": "2026-12-22T20:13:42.279369+00:00",
   "firms": [
     {
       "name": "LaSalle Network",
@@ -74,16 +74,6 @@
           "department": null,
           "_hash": "6bf71b59d0db",
           "discovered_at": "2026-12-15T11:11:03.199765+00:00",
-          "is_new": false
-        },
-        {
-          "title": "project manager- healthcare applications",
-          "url": "https://www.randstadusa.com/jobs/4/1388767/project-manager-healthcare-applications_saint-louis/",
-          "location": "",
-          "firm": "Randstad",
-          "department": null,
-          "_hash": "95b1b02967f8",
-          "discovered_at": "2026-12-08T03:24:00.337249+00:00",
           "is_new": false
         },
         {
@@ -249,6 +239,16 @@
       "url": "https://epitec.com/wp-json/matador/v1/jobs/job-listings",
       "jobs": [
         {
+          "title": "Project Manager II",
+          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/project-manager-ii-124348/",
+          "location": "Quincy",
+          "firm": "Epitec",
+          "department": null,
+          "_hash": "b66bb4415a77",
+          "discovered_at": "2026-12-22T20:13:42.279369+00:00",
+          "is_new": true
+        },
+        {
           "title": "Lead Project Manager \u2013 P5",
           "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/lead-project-manager-p5-124291/",
           "location": "Alpharetta",
@@ -256,16 +256,6 @@
           "department": null,
           "_hash": "71c263c5f48f",
           "discovered_at": "2026-12-21T21:59:35.047012+00:00",
-          "is_new": false
-        },
-        {
-          "title": "PUC: IT Project Manager",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/puc-it-project-manager-108996/",
-          "location": "",
-          "firm": "Epitec",
-          "department": null,
-          "_hash": "9f12ab614e43",
-          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
           "is_new": false
         },
         {
@@ -279,29 +269,9 @@
           "is_new": false
         },
         {
-          "title": "IT Infrastructure Project Manager",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/it-infrastructure-project-manager-106514/",
-          "location": "",
-          "firm": "Epitec",
-          "department": null,
-          "_hash": "275944e09108",
-          "discovered_at": "2026-12-11T06:59:33.826060+00:00",
-          "is_new": false
-        },
-        {
           "title": "Program Manager III",
           "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/program-manager-iii-124265/",
           "location": "Cranston",
-          "firm": "Epitec",
-          "department": null,
-          "_hash": "a1c5bd018b31",
-          "discovered_at": "2026-12-02T18:02:46.265402+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Program Manager III",
-          "url": "https://epitec.com/jobs-at-epitec-careerportaldomainroot/program-manager-iii-109281/",
-          "location": "Portland",
           "firm": "Epitec",
           "department": null,
           "_hash": "a1c5bd018b31",
@@ -344,6 +314,16 @@
       "name": "Aquent",
       "url": "",
       "jobs": [
+        {
+          "title": "Creative Production Project Manager",
+          "url": "https://aquent.com/find-work/215320",
+          "location": "New York City, NY",
+          "firm": "Aquent",
+          "department": null,
+          "_hash": "d2e6198cd406",
+          "discovered_at": "2026-12-22T20:13:42.279369+00:00",
+          "is_new": true
+        },
         {
           "title": "Project Manager - Pharma",
           "url": "https://aquent.com/find-work/215254",
