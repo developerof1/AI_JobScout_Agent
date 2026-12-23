@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-23T03:05:19.855346+00:00",
+  "last_run": "2026-12-23T19:49:40.907931+00:00",
   "firms": [
     {
       "name": "Built In Chicago \u2014 Project/Program Management",
@@ -13,26 +13,6 @@
           "department": "program_management",
           "_hash": "45667e36e6f4",
           "discovered_at": "2026-09-24T01:02:46.063422+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Project Manager, Clinical Partnerships",
-          "url": "https://builtinchicago.org/job/project-manager-clinical-partnerships/13851590",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Project/Program Management",
-          "department": "program_management",
-          "_hash": "00d530c80dc8",
-          "discovered_at": "2026-12-22T20:16:09.307715+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Medicaid Implementation Senior Project Manager",
-          "url": "https://builtinchicago.org/job/medicaid-implementation-senior-project-manager/13838851",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Project/Program Management",
-          "department": "program_management",
-          "_hash": "158c13fc4aeb",
-          "discovered_at": "2026-12-22T20:16:09.307715+00:00",
           "is_new": false
         },
         {
@@ -56,16 +36,6 @@
           "is_new": false
         },
         {
-          "title": "Top  Companies in Chicago, IL Hiring Program & Project Management Roles",
-          "url": "",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Project/Program Management",
-          "department": "program_management",
-          "_hash": "2da408c60be2",
-          "discovered_at": "2026-11-06T03:07:15.251342+00:00",
-          "is_new": false
-        },
-        {
           "title": "Project Manager, Operations",
           "url": "https://builtinchicago.org/job/project-manager-operations/13721040",
           "location": "",
@@ -83,6 +53,16 @@
           "department": "program_management",
           "_hash": "f38458a5b8de",
           "discovered_at": "2026-12-15T11:14:52.738582+00:00",
+          "is_new": false
+        },
+        {
+          "title": "Top  Companies in Chicago, IL Hiring Program & Project Management Roles",
+          "url": "",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Project/Program Management",
+          "department": "program_management",
+          "_hash": "2da408c60be2",
+          "discovered_at": "2026-11-06T03:07:15.251342+00:00",
           "is_new": false
         },
         {
@@ -162,6 +142,16 @@
           "firm": "Built In Chicago \u2014 Project/Program Management",
           "department": "program_management",
           "_hash": "03da8fe71904",
+          "discovered_at": "2026-11-06T03:07:15.251342+00:00",
+          "is_new": false
+        },
+        {
+          "title": "Senior Program Manager",
+          "url": "https://builtinchicago.org/job/senior-program-manager/13871476",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Project/Program Management",
+          "department": "program_management",
+          "_hash": "25fb247c67e4",
           "discovered_at": "2026-11-06T03:07:15.251342+00:00",
           "is_new": false
         },
@@ -366,14 +356,14 @@
           "is_new": false
         },
         {
-          "title": "CRM Sr. Associate - Project Manager",
-          "url": "https://builtinchicago.org/job/crm-sr-associate-project-manager/12745472",
+          "title": "Revenue Cycle Project Manager",
+          "url": "https://builtinchicago.org/job/revenue-cycle-project-manager/12745466",
           "location": "",
           "firm": "Built In Chicago \u2014 Project/Program Management",
           "department": "program_management",
-          "_hash": "1332ecca74ab",
-          "discovered_at": "2026-12-02T18:01:02.030391+00:00",
-          "is_new": false
+          "_hash": "8e5785e6bd5a",
+          "discovered_at": "2026-12-23T19:49:40.907931+00:00",
+          "is_new": true
         },
         {
           "title": "Assistant Project Manager (Mobile/Field-based)",
@@ -453,7 +443,7 @@
           "department": "program_management",
           "_hash": "440289a5146b",
           "discovered_at": "2026-12-23T03:05:19.855346+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Implementation Project Manager",
@@ -583,7 +573,17 @@
           "department": "program_management",
           "_hash": "2310f6392bb1",
           "discovered_at": "2026-12-23T03:05:19.855346+00:00",
-          "is_new": true
+          "is_new": false
+        },
+        {
+          "title": "Implementation Project Manager",
+          "url": "https://builtinchicago.org/job/implementation-project-manager/11343665",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Project/Program Management",
+          "department": "program_management",
+          "_hash": "45667e36e6f4",
+          "discovered_at": "2026-09-24T01:02:46.063422+00:00",
+          "is_new": false
         }
       ]
     },
@@ -591,6 +591,16 @@
       "name": "Built In Chicago \u2014 Product",
       "url": "https://builtinchicago.org/jobs/product/healthtech?page=1",
       "jobs": [
+        {
+          "title": "Senior Product Manager | Reimbursement / Revenue Cycle Management",
+          "url": "https://builtinchicago.org/job/senior-product-manager-reimbursement-revenue-cycle-management/13899266",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Product",
+          "department": "product_management",
+          "_hash": "15f4db86fb1c",
+          "discovered_at": "2026-12-23T19:49:40.907931+00:00",
+          "is_new": true
+        },
         {
           "title": "Tech Product Manager",
           "url": "https://builtinchicago.org/job/tech-product-manager/13855755",
@@ -662,16 +672,6 @@
           "is_new": false
         },
         {
-          "title": "Top  Companies in Chicago, IL Hiring Product Management Roles",
-          "url": "",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Product",
-          "department": "product_management",
-          "_hash": "94a1b67371bd",
-          "discovered_at": "2026-09-03T22:10:59.586864+00:00",
-          "is_new": false
-        },
-        {
           "title": "Product Manager - Provider Administration",
           "url": "https://builtinchicago.org/job/product-manager-provider-administration/13694773",
           "location": "",
@@ -679,6 +679,16 @@
           "department": "product_management",
           "_hash": "cd767f17f48a",
           "discovered_at": "2026-12-21T21:59:43.108031+00:00",
+          "is_new": false
+        },
+        {
+          "title": "Top  Companies in Chicago, IL Hiring Product Management Roles",
+          "url": "",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Product",
+          "department": "product_management",
+          "_hash": "94a1b67371bd",
+          "discovered_at": "2026-09-03T22:10:59.586864+00:00",
           "is_new": false
         },
         {
@@ -730,6 +740,16 @@
           "_hash": "ee61d84a5266",
           "discovered_at": "2026-11-12T03:36:14.053860+00:00",
           "is_new": false
+        },
+        {
+          "title": "Product Manager - Vendor Oversight/Payer background",
+          "url": "https://builtinchicago.org/job/product-manager-vendor-oversight-payer-background/13885797",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Product",
+          "department": "product_management",
+          "_hash": "2d70bf58ab39",
+          "discovered_at": "2026-12-23T19:49:40.907931+00:00",
+          "is_new": true
         },
         {
           "title": "Product Manager",
@@ -1039,16 +1059,6 @@
           "department": "product_management",
           "_hash": "d8d91ba52a8f",
           "discovered_at": "2026-12-01T04:30:20.353078+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Senior Product Manager (Insurance)",
-          "url": "https://builtinchicago.org/job/senior-product-manager-insurance/12540010",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Product",
-          "department": "product_management",
-          "_hash": "d99714a96d35",
-          "discovered_at": "2026-11-27T04:47:07.295601+00:00",
           "is_new": false
         },
         {
@@ -1399,7 +1409,17 @@
           "department": "product_management",
           "_hash": "7b19464565cc",
           "discovered_at": "2026-12-23T03:05:19.855346+00:00",
-          "is_new": true
+          "is_new": false
+        },
+        {
+          "title": "Product Manager",
+          "url": "https://builtinchicago.org/job/product-manager/9087004",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Product",
+          "department": "product_management",
+          "_hash": "0e656f4fa9f2",
+          "discovered_at": "2026-09-03T22:10:59.586864+00:00",
+          "is_new": false
         }
       ]
     },
@@ -1558,6 +1578,36 @@
           "is_new": false
         },
         {
+          "title": "Sr Client Success Manager",
+          "url": "https://builtinchicago.org/job/sr-client-success-manager/13875011",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Customer Success",
+          "department": "customer_success",
+          "_hash": "ed5a0ba989c8",
+          "discovered_at": "2026-12-20T01:42:01.109937+00:00",
+          "is_new": false
+        },
+        {
+          "title": "Client Success Manager",
+          "url": "https://builtinchicago.org/job/client-success-manager/13873930",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Customer Success",
+          "department": "customer_success",
+          "_hash": "1914c7c46c8e",
+          "discovered_at": "2026-10-01T19:19:53.978569+00:00",
+          "is_new": false
+        },
+        {
+          "title": "Customer Success Specialist",
+          "url": "https://builtinchicago.org/job/customer-success-specialist/13871464",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Customer Success",
+          "department": "customer_success",
+          "_hash": "85196b3b8332",
+          "discovered_at": "2026-12-23T19:49:40.907931+00:00",
+          "is_new": true
+        },
+        {
           "title": "Director, Customer Engagement",
           "url": "https://builtinchicago.org/job/director-customer-engagement/13864638",
           "location": "",
@@ -1565,7 +1615,7 @@
           "department": "customer_success",
           "_hash": "3dc886b6d873",
           "discovered_at": "2026-12-23T03:05:19.855346+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Client Support Specialist (US)",
@@ -1605,16 +1655,6 @@
           "department": "customer_success",
           "_hash": "96ece7b9716c",
           "discovered_at": "2026-12-19T01:54:17.487730+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Sr Client Success Manager",
-          "url": "https://builtinchicago.org/job/sr-client-success-manager/13803000",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Customer Success",
-          "department": "customer_success",
-          "_hash": "ed5a0ba989c8",
-          "discovered_at": "2026-12-20T01:42:01.109937+00:00",
           "is_new": false
         },
         {
@@ -2035,16 +2075,6 @@
           "department": "customer_success",
           "_hash": "f93957d7c2da",
           "discovered_at": "2026-10-01T19:19:53.978569+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Director of Client Services",
-          "url": "https://builtinchicago.org/job/director-client-services/12494946",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Customer Success",
-          "department": "customer_success",
-          "_hash": "90d781883502",
-          "discovered_at": "2026-11-26T22:52:21.413498+00:00",
           "is_new": false
         }
       ]
