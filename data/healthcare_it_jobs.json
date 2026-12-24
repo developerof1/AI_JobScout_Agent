@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-23T19:49:40.907931+00:00",
+  "last_run": "2026-12-24T03:02:14.527341+00:00",
   "firms": [
     {
       "name": "Built In Chicago \u2014 Project/Program Management",
@@ -363,7 +363,7 @@
           "department": "program_management",
           "_hash": "8e5785e6bd5a",
           "discovered_at": "2026-12-23T19:49:40.907931+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Assistant Project Manager (Mobile/Field-based)",
@@ -599,7 +599,7 @@
           "department": "product_management",
           "_hash": "15f4db86fb1c",
           "discovered_at": "2026-12-23T19:49:40.907931+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Tech Product Manager",
@@ -749,7 +749,7 @@
           "department": "product_management",
           "_hash": "2d70bf58ab39",
           "discovered_at": "2026-12-23T19:49:40.907931+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Product Manager",
@@ -1568,14 +1568,14 @@
           "is_new": false
         },
         {
-          "title": "Customer Success Manager (Healthcare SAAS)",
-          "url": "https://builtinchicago.org/job/customer-success-manager-healthcare-saas/13051307",
+          "title": "Senior Program Manager, Client Partnerships",
+          "url": "https://builtinchicago.org/job/senior-program-manager-client-partnerships/13909381",
           "location": "",
           "firm": "Built In Chicago \u2014 Customer Success",
           "department": "customer_success",
-          "_hash": "a96266d8f10b",
-          "discovered_at": "2026-12-10T04:57:17.776943+00:00",
-          "is_new": false
+          "_hash": "3e1802541eb2",
+          "discovered_at": "2026-12-24T03:02:14.527341+00:00",
+          "is_new": true
         },
         {
           "title": "Sr Client Success Manager",
@@ -1605,7 +1605,7 @@
           "department": "customer_success",
           "_hash": "85196b3b8332",
           "discovered_at": "2026-12-23T19:49:40.907931+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Director, Customer Engagement",
@@ -1928,16 +1928,6 @@
           "is_new": false
         },
         {
-          "title": "Sr. Client Success Manager - Telehealth",
-          "url": "https://builtinchicago.org/job/sr-client-success-manager-telehealth/12818407",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Customer Success",
-          "department": "customer_success",
-          "_hash": "cbe3f6f97975",
-          "discovered_at": "2026-12-10T04:57:17.776943+00:00",
-          "is_new": false
-        },
-        {
           "title": "Client Success Manager",
           "url": "https://builtinchicago.org/job/client-success-manager/13073489",
           "location": "",
@@ -1954,6 +1944,16 @@
           "firm": "Built In Chicago \u2014 Customer Success",
           "department": "customer_success",
           "_hash": "c362a4189fec",
+          "discovered_at": "2026-12-10T04:57:17.776943+00:00",
+          "is_new": false
+        },
+        {
+          "title": "Customer Success Manager (Healthcare SAAS)",
+          "url": "https://builtinchicago.org/job/customer-success-manager-healthcare-saas/13051307",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Customer Success",
+          "department": "customer_success",
+          "_hash": "a96266d8f10b",
           "discovered_at": "2026-12-10T04:57:17.776943+00:00",
           "is_new": false
         },
