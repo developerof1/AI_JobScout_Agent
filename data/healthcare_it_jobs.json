@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-26T02:46:04.644445+00:00",
+  "last_run": "2026-12-26T18:41:07.372418+00:00",
   "firms": [
     {
       "name": "Built In Chicago \u2014 Project/Program Management",
@@ -583,6 +583,16 @@
           "department": "program_management",
           "_hash": "4e3e55360c98",
           "discovered_at": "2026-12-26T02:46:04.644445+00:00",
+          "is_new": false
+        },
+        {
+          "title": "Senior Client Coding Project Manager",
+          "url": "https://builtinchicago.org/job/senior-client-coding-project-manager/6950600",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Project/Program Management",
+          "department": "program_management",
+          "_hash": "c3262a431aaa",
+          "discovered_at": "2026-12-26T18:41:07.372418+00:00",
           "is_new": true
         }
       ]
