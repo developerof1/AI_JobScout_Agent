@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-27T18:45:40.408181+00:00",
+  "last_run": "2026-12-28T02:40:49.739859+00:00",
   "firms": [
     {
       "name": "Built In Chicago \u2014 Project/Program Management",
@@ -593,7 +593,7 @@
           "department": "program_management",
           "_hash": "3018546dc3aa",
           "discovered_at": "2026-12-27T18:45:40.408181+00:00",
-          "is_new": true
+          "is_new": false
         }
       ]
     },
@@ -1578,6 +1578,16 @@
           "is_new": false
         },
         {
+          "title": "Vice President, Client Success",
+          "url": "https://builtinchicago.org/job/vice-president-client-success/13974281",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Customer Success",
+          "department": "customer_success",
+          "_hash": "fde676d5cb95",
+          "discovered_at": "2026-12-28T02:40:49.739859+00:00",
+          "is_new": true
+        },
+        {
           "title": "Senior Program Manager, Client Partnerships",
           "url": "https://builtinchicago.org/job/senior-program-manager-client-partnerships/13909381",
           "location": "",
@@ -2065,16 +2075,6 @@
           "department": "customer_success",
           "_hash": "f93957d7c2da",
           "discovered_at": "2026-10-01T19:19:53.978569+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Director of Client Services",
-          "url": "https://builtinchicago.org/job/director-client-services/12494946",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Customer Success",
-          "department": "customer_success",
-          "_hash": "90d781883502",
-          "discovered_at": "2026-12-24T19:50:01.143434+00:00",
           "is_new": false
         }
       ]
