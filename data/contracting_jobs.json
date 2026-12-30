@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-29T21:06:40.618214+00:00",
+  "last_run": "2026-12-30T03:16:39.018143+00:00",
   "firms": [
     {
       "name": "LaSalle Network",
@@ -13,7 +13,7 @@
           "department": null,
           "_hash": "212319c9931c",
           "discovered_at": "2026-12-29T21:06:40.618214+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Senior Product Manager",
@@ -124,7 +124,7 @@
           "department": null,
           "_hash": "cf826d55ec05",
           "discovered_at": "2026-12-29T21:06:40.618214+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "program manager iii",
