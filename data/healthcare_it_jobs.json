@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-31T20:50:06.797601+00:00",
+  "last_run": "2027-01-01T03:32:02.781431+00:00",
   "firms": [
     {
       "name": "Built In Chicago \u2014 Project/Program Management",
@@ -123,7 +123,7 @@
           "department": "program_management",
           "_hash": "8eb3f0a14124",
           "discovered_at": "2026-12-31T20:50:06.797601+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Project Manager",
@@ -153,7 +153,7 @@
           "department": "program_management",
           "_hash": "cabcb388bc24",
           "discovered_at": "2026-12-31T20:50:06.797601+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "IS Program Manager - Remote",
@@ -163,26 +163,6 @@
           "department": "program_management",
           "_hash": "6b651db54631",
           "discovered_at": "2026-12-30T20:36:18.554967+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Sr Project Manager",
-          "url": "https://builtinchicago.org/job/sr-project-manager/13674347",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Project/Program Management",
-          "department": "program_management",
-          "_hash": "f33a56e46d01",
-          "discovered_at": "2026-12-30T03:15:58.507085+00:00",
-          "is_new": false
-        },
-        {
-          "title": "Sr. Program Manager (Remote)",
-          "url": "https://builtinchicago.org/job/program-manager-remote/13705581",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Project/Program Management",
-          "department": "program_management",
-          "_hash": "5a937ca99757",
-          "discovered_at": "2026-12-30T03:15:58.507085+00:00",
           "is_new": false
         },
         {
@@ -554,6 +534,26 @@
           "_hash": "45667e36e6f4",
           "discovered_at": "2026-09-24T01:02:46.063422+00:00",
           "is_new": false
+        },
+        {
+          "title": "Senior IT Project Manager",
+          "url": "https://builtinchicago.org/job/senior-it-project-manager/8358648",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Project/Program Management",
+          "department": "program_management",
+          "_hash": "4e3e55360c98",
+          "discovered_at": "2027-01-01T03:32:02.781431+00:00",
+          "is_new": true
+        },
+        {
+          "title": "Senior Client Coding Project Manager",
+          "url": "https://builtinchicago.org/job/senior-client-coding-project-manager/6950600",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Project/Program Management",
+          "department": "program_management",
+          "_hash": "c3262a431aaa",
+          "discovered_at": "2027-01-01T03:32:02.781431+00:00",
+          "is_new": true
         }
       ]
     },
@@ -729,6 +729,16 @@
           "department": "product_management",
           "_hash": "ee61d84a5266",
           "discovered_at": "2026-11-12T03:36:14.053860+00:00",
+          "is_new": false
+        },
+        {
+          "title": "Product Manager, Client Services",
+          "url": "https://builtinchicago.org/job/product-manager-client-services/14064647",
+          "location": "",
+          "firm": "Built In Chicago \u2014 Product",
+          "department": "product_management",
+          "_hash": "171d7d7d8c64",
+          "discovered_at": "2026-11-24T06:45:07.642482+00:00",
           "is_new": false
         },
         {
@@ -1092,16 +1102,6 @@
           "is_new": false
         },
         {
-          "title": "Product Manager, Client Services",
-          "url": "https://builtinchicago.org/job/product-manager-client-services/12430272",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Product",
-          "department": "product_management",
-          "_hash": "171d7d7d8c64",
-          "discovered_at": "2026-11-24T06:45:07.642482+00:00",
-          "is_new": false
-        },
-        {
           "title": "Senior Associate Product Manager",
           "url": "https://builtinchicago.org/job/senior-associate-product-manager/12428537",
           "location": "",
@@ -1399,7 +1399,7 @@
           "department": "product_management",
           "_hash": "d565cbe3e111",
           "discovered_at": "2026-12-31T20:50:06.797601+00:00",
-          "is_new": true
+          "is_new": false
         }
       ]
     },
@@ -1555,16 +1555,6 @@
           "department": "customer_success",
           "_hash": "9fc50616a341",
           "discovered_at": "2026-12-31T20:50:06.797601+00:00",
-          "is_new": true
-        },
-        {
-          "title": "Client Support Associate",
-          "url": "https://builtinchicago.org/job/client-support-associate/14038785",
-          "location": "",
-          "firm": "Built In Chicago \u2014 Customer Success",
-          "department": "customer_success",
-          "_hash": "d0d140d5105a",
-          "discovered_at": "2026-12-31T03:25:37.035570+00:00",
           "is_new": false
         },
         {
